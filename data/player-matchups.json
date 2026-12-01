@@ -31,9 +31,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 11.533333333333333,
-    "opponent_matchup_rank": 21,
+    "opponent_matchup_rank": 22,
     "opponent_last3_ppr_allowed_per_game": 6.733333333333333,
-    "opponent_last3_matchup_rank": 27
+    "opponent_last3_matchup_rank": 28
   },
   {
     "season": 2026,
@@ -48,10 +48,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 18.14,
-    "opponent_matchup_rank": 29,
-    "opponent_last3_ppr_allowed_per_game": 14.9,
-    "opponent_last3_matchup_rank": 29
+    "opponent_ppr_allowed_per_game": 19.045454545454547,
+    "opponent_matchup_rank": 28,
+    "opponent_last3_ppr_allowed_per_game": 19.3,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -69,7 +69,7 @@
     "opponent_ppr_allowed_per_game": 28.2,
     "opponent_matchup_rank": 1,
     "opponent_last3_ppr_allowed_per_game": 30.8,
-    "opponent_last3_matchup_rank": 6
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -84,10 +84,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 16.778,
-    "opponent_matchup_rank": 16,
-    "opponent_last3_ppr_allowed_per_game": 12.819999999999999,
-    "opponent_last3_matchup_rank": 25
+    "opponent_ppr_allowed_per_game": 16.565454545454546,
+    "opponent_matchup_rank": 17,
+    "opponent_last3_ppr_allowed_per_game": 13.36,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -102,10 +102,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 15.45,
-    "opponent_matchup_rank": 7,
-    "opponent_last3_ppr_allowed_per_game": 6.5,
-    "opponent_last3_matchup_rank": 30
+    "opponent_ppr_allowed_per_game": 15.036363636363637,
+    "opponent_matchup_rank": 8,
+    "opponent_last3_ppr_allowed_per_game": 7.966666666666666,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -175,7 +175,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 26.70909090909091,
-    "opponent_matchup_rank": 3,
+    "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 31.7,
     "opponent_last3_matchup_rank": 5
   },
@@ -193,9 +193,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 22.90909090909091,
-    "opponent_matchup_rank": 12,
+    "opponent_matchup_rank": 13,
     "opponent_last3_ppr_allowed_per_game": 35.1,
-    "opponent_last3_matchup_rank": 3
+    "opponent_last3_matchup_rank": 2
   },
   {
     "season": 2026,
@@ -210,10 +210,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 35.43,
-    "opponent_matchup_rank": 5,
-    "opponent_last3_ppr_allowed_per_game": 52.2,
-    "opponent_last3_matchup_rank": 4
+    "opponent_ppr_allowed_per_game": 34.43636363636364,
+    "opponent_matchup_rank": 6,
+    "opponent_last3_ppr_allowed_per_game": 38.35,
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -228,10 +228,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 31.1,
-    "opponent_matchup_rank": 19,
-    "opponent_last3_ppr_allowed_per_game": 45.3,
-    "opponent_last3_matchup_rank": 5
+    "opponent_ppr_allowed_per_game": 28.7,
+    "opponent_matchup_rank": 24,
+    "opponent_last3_ppr_allowed_per_game": 25.0,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -282,10 +282,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.16909090909091,
-    "opponent_matchup_rank": 2,
-    "opponent_last3_ppr_allowed_per_game": 22.26,
-    "opponent_last3_matchup_rank": 5
+    "opponent_ppr_allowed_per_game": 19.971666666666668,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 17.106666666666666,
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -336,10 +336,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 18.14,
-    "opponent_matchup_rank": 29,
-    "opponent_last3_ppr_allowed_per_game": 14.9,
-    "opponent_last3_matchup_rank": 29
+    "opponent_ppr_allowed_per_game": 19.045454545454547,
+    "opponent_matchup_rank": 28,
+    "opponent_last3_ppr_allowed_per_game": 19.3,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -354,10 +354,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 44.769999999999996,
+    "opponent_ppr_allowed_per_game": 43.11818181818182,
     "opponent_matchup_rank": 1,
-    "opponent_last3_ppr_allowed_per_game": 61.2,
-    "opponent_last3_matchup_rank": 1
+    "opponent_last3_ppr_allowed_per_game": 49.666666666666664,
+    "opponent_last3_matchup_rank": 3
   },
   {
     "season": 2026,
@@ -426,9 +426,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.966,
-    "opponent_matchup_rank": 4,
-    "opponent_last3_ppr_allowed_per_game": 31.34,
+    "opponent_ppr_allowed_per_game": 20.55272727272727,
+    "opponent_matchup_rank": 3,
+    "opponent_last3_ppr_allowed_per_game": 26.366666666666664,
     "opponent_last3_matchup_rank": 2
   },
   {
@@ -445,7 +445,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 26.70909090909091,
-    "opponent_matchup_rank": 3,
+    "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 31.7,
     "opponent_last3_matchup_rank": 5
   },
@@ -462,10 +462,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.25,
-    "opponent_matchup_rank": 15,
-    "opponent_last3_ppr_allowed_per_game": 24.8,
-    "opponent_last3_matchup_rank": 17
+    "opponent_ppr_allowed_per_game": 23.263636363636365,
+    "opponent_matchup_rank": 12,
+    "opponent_last3_ppr_allowed_per_game": 27.666666666666668,
+    "opponent_last3_matchup_rank": 10
   },
   {
     "season": 2026,
@@ -483,7 +483,25 @@
     "opponent_ppr_allowed_per_game": 20.054545454545455,
     "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 6.733333333333333,
-    "opponent_last3_matchup_rank": 27
+    "opponent_last3_matchup_rank": 28
+  },
+  {
+    "season": 2026,
+    "through_week": 12,
+    "upcoming_week": 13,
+    "player_id": "00-0036841",
+    "player_name": "A.Trammell",
+    "position": "WR",
+    "team": "JAC",
+    "opponent": "CHI",
+    "home_away": "AWAY",
+    "game_date": "2026-12-06",
+    "bye": false,
+    "matchup_available": true,
+    "opponent_ppr_allowed_per_game": 31.127272727272725,
+    "opponent_matchup_rank": 17,
+    "opponent_last3_ppr_allowed_per_game": 35.7,
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -498,10 +516,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 16.084,
+    "opponent_ppr_allowed_per_game": 15.932727272727272,
     "opponent_matchup_rank": 21,
-    "opponent_last3_ppr_allowed_per_game": 15.620000000000001,
-    "opponent_last3_matchup_rank": 20
+    "opponent_last3_ppr_allowed_per_game": 15.22,
+    "opponent_last3_matchup_rank": 18
   },
   {
     "season": 2026,
@@ -519,7 +537,7 @@
     "opponent_ppr_allowed_per_game": 20.79090909090909,
     "opponent_matchup_rank": 21,
     "opponent_last3_ppr_allowed_per_game": 24.499999999999996,
-    "opponent_last3_matchup_rank": 18
+    "opponent_last3_matchup_rank": 13
   },
   {
     "season": 2026,
@@ -537,7 +555,7 @@
     "opponent_ppr_allowed_per_game": 34.17272727272727,
     "opponent_matchup_rank": 7,
     "opponent_last3_ppr_allowed_per_game": 26.1,
-    "opponent_last3_matchup_rank": 24
+    "opponent_last3_matchup_rank": 22
   },
   {
     "season": 2026,
@@ -552,9 +570,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 11.129999999999999,
-    "opponent_matchup_rank": 24,
-    "opponent_last3_ppr_allowed_per_game": 16.7,
+    "opponent_ppr_allowed_per_game": 11.818181818181818,
+    "opponent_matchup_rank": 21,
+    "opponent_last3_ppr_allowed_per_game": 17.366666666666667,
     "opponent_last3_matchup_rank": 4
   },
   {
@@ -571,9 +589,27 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 33.74363636363636,
-    "opponent_matchup_rank": 10,
+    "opponent_matchup_rank": 8,
     "opponent_last3_ppr_allowed_per_game": 29.833333333333332,
-    "opponent_last3_matchup_rank": 18
+    "opponent_last3_matchup_rank": 20
+  },
+  {
+    "season": 2026,
+    "through_week": 12,
+    "upcoming_week": 13,
+    "player_id": "00-0041123",
+    "player_name": "B.Morton",
+    "position": "QB",
+    "team": "NE",
+    "opponent": "BUF",
+    "home_away": "HOME",
+    "game_date": "2026-12-06",
+    "bye": false,
+    "matchup_available": true,
+    "opponent_ppr_allowed_per_game": 13.692727272727273,
+    "opponent_matchup_rank": 26,
+    "opponent_last3_ppr_allowed_per_game": 7.38,
+    "opponent_last3_matchup_rank": 31
   },
   {
     "season": 2026,
@@ -588,10 +624,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 12.959999999999999,
+    "opponent_ppr_allowed_per_game": 12.881818181818181,
     "opponent_matchup_rank": 15,
-    "opponent_last3_ppr_allowed_per_game": 14.5,
-    "opponent_last3_matchup_rank": 6
+    "opponent_last3_ppr_allowed_per_game": 13.700000000000001,
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -606,10 +642,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 34.1,
-    "opponent_matchup_rank": 8,
-    "opponent_last3_ppr_allowed_per_game": 24.35,
-    "opponent_last3_matchup_rank": 25
+    "opponent_ppr_allowed_per_game": 33.60909090909091,
+    "opponent_matchup_rank": 10,
+    "opponent_last3_ppr_allowed_per_game": 25.8,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -645,7 +681,7 @@
     "opponent_ppr_allowed_per_game": 12.11,
     "opponent_matchup_rank": 19,
     "opponent_last3_ppr_allowed_per_game": 6.6,
-    "opponent_last3_matchup_rank": 29
+    "opponent_last3_matchup_rank": 30
   },
   {
     "season": 2026,
@@ -661,9 +697,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 22.90909090909091,
-    "opponent_matchup_rank": 12,
+    "opponent_matchup_rank": 13,
     "opponent_last3_ppr_allowed_per_game": 35.1,
-    "opponent_last3_matchup_rank": 3
+    "opponent_last3_matchup_rank": 2
   },
   {
     "season": 2026,
@@ -697,9 +733,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 18.78181818181818,
-    "opponent_matchup_rank": 27,
+    "opponent_matchup_rank": 29,
     "opponent_last3_ppr_allowed_per_game": 17.166666666666668,
-    "opponent_last3_matchup_rank": 25
+    "opponent_last3_matchup_rank": 26
   },
   {
     "season": 2026,
@@ -714,10 +750,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 15.12,
-    "opponent_matchup_rank": 8,
-    "opponent_last3_ppr_allowed_per_game": 11.8,
-    "opponent_last3_matchup_rank": 11
+    "opponent_ppr_allowed_per_game": 13.918181818181818,
+    "opponent_matchup_rank": 13,
+    "opponent_last3_ppr_allowed_per_game": 8.5,
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -732,10 +768,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 28.43,
-    "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 16.5,
-    "opponent_last3_matchup_rank": 31
+    "opponent_ppr_allowed_per_game": 27.572727272727274,
+    "opponent_matchup_rank": 26,
+    "opponent_last3_ppr_allowed_per_game": 17.333333333333332,
+    "opponent_last3_matchup_rank": 32
   },
   {
     "season": 2026,
@@ -750,10 +786,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 16.262,
-    "opponent_matchup_rank": 19,
-    "opponent_last3_ppr_allowed_per_game": 8.64,
-    "opponent_last3_matchup_rank": 30
+    "opponent_ppr_allowed_per_game": 16.012727272727275,
+    "opponent_matchup_rank": 20,
+    "opponent_last3_ppr_allowed_per_game": 10.266666666666667,
+    "opponent_last3_matchup_rank": 28
   },
   {
     "season": 2026,
@@ -769,9 +805,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 25.958333333333332,
-    "opponent_matchup_rank": 5,
+    "opponent_matchup_rank": 4,
     "opponent_last3_ppr_allowed_per_game": 26.433333333333334,
-    "opponent_last3_matchup_rank": 13
+    "opponent_last3_matchup_rank": 11
   },
   {
     "season": 2026,
@@ -804,10 +840,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.53,
-    "opponent_matchup_rank": 14,
-    "opponent_last3_ppr_allowed_per_game": 42.1,
-    "opponent_last3_matchup_rank": 7
+    "opponent_ppr_allowed_per_game": 30.663636363636364,
+    "opponent_matchup_rank": 21,
+    "opponent_last3_ppr_allowed_per_game": 32.06666666666667,
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -822,10 +858,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 34.1,
-    "opponent_matchup_rank": 8,
-    "opponent_last3_ppr_allowed_per_game": 24.35,
-    "opponent_last3_matchup_rank": 25
+    "opponent_ppr_allowed_per_game": 33.60909090909091,
+    "opponent_matchup_rank": 10,
+    "opponent_last3_ppr_allowed_per_game": 25.8,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -840,10 +876,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 34.1,
-    "opponent_matchup_rank": 8,
-    "opponent_last3_ppr_allowed_per_game": 24.35,
-    "opponent_last3_matchup_rank": 25
+    "opponent_ppr_allowed_per_game": 33.60909090909091,
+    "opponent_matchup_rank": 10,
+    "opponent_last3_ppr_allowed_per_game": 25.8,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -876,9 +912,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 33.989999999999995,
-    "opponent_matchup_rank": 9,
-    "opponent_last3_ppr_allowed_per_game": 60.5,
+    "opponent_ppr_allowed_per_game": 34.59090909090909,
+    "opponent_matchup_rank": 5,
+    "opponent_last3_ppr_allowed_per_game": 53.86666666666667,
     "opponent_last3_matchup_rank": 2
   },
   {
@@ -894,10 +930,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 12.15,
+    "opponent_ppr_allowed_per_game": 12.163636363636364,
     "opponent_matchup_rank": 18,
-    "opponent_last3_ppr_allowed_per_game": 12.6,
-    "opponent_last3_matchup_rank": 9
+    "opponent_last3_ppr_allowed_per_game": 12.5,
+    "opponent_last3_matchup_rank": 11
   },
   {
     "season": 2026,
@@ -933,7 +969,7 @@
     "opponent_ppr_allowed_per_game": 30.82,
     "opponent_matchup_rank": 20,
     "opponent_last3_ppr_allowed_per_game": 34.0,
-    "opponent_last3_matchup_rank": 14
+    "opponent_last3_matchup_rank": 10
   },
   {
     "season": 2026,
@@ -967,9 +1003,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 11.30909090909091,
-    "opponent_matchup_rank": 23,
+    "opponent_matchup_rank": 24,
     "opponent_last3_ppr_allowed_per_game": 10.9,
-    "opponent_last3_matchup_rank": 14
+    "opponent_last3_matchup_rank": 15
   },
   {
     "season": 2026,
@@ -985,7 +1021,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 11.418181818181818,
-    "opponent_matchup_rank": 22,
+    "opponent_matchup_rank": 23,
     "opponent_last3_ppr_allowed_per_game": 7.966666666666666,
     "opponent_last3_matchup_rank": 24
   },
@@ -1002,10 +1038,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 10.8,
+    "opponent_ppr_allowed_per_game": 11.181818181818182,
     "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 9.899999999999999,
-    "opponent_last3_matchup_rank": 16
+    "opponent_last3_ppr_allowed_per_game": 12.45,
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -1039,9 +1075,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 31.127272727272725,
-    "opponent_matchup_rank": 18,
+    "opponent_matchup_rank": 17,
     "opponent_last3_ppr_allowed_per_game": 35.7,
-    "opponent_last3_matchup_rank": 11
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -1056,10 +1092,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.690909090909095,
-    "opponent_matchup_rank": 12,
-    "opponent_last3_ppr_allowed_per_game": 34.75,
-    "opponent_last3_matchup_rank": 13
+    "opponent_ppr_allowed_per_game": 31.933333333333334,
+    "opponent_matchup_rank": 16,
+    "opponent_last3_ppr_allowed_per_game": 31.03333333333333,
+    "opponent_last3_matchup_rank": 18
   },
   {
     "season": 2026,
@@ -1077,7 +1113,7 @@
     "opponent_ppr_allowed_per_game": 21.663636363636364,
     "opponent_matchup_rank": 18,
     "opponent_last3_ppr_allowed_per_game": 25.599999999999998,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -1110,10 +1146,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 18.366,
-    "opponent_matchup_rank": 10,
-    "opponent_last3_ppr_allowed_per_game": 16.75,
-    "opponent_last3_matchup_rank": 15
+    "opponent_ppr_allowed_per_game": 18.279999999999998,
+    "opponent_matchup_rank": 7,
+    "opponent_last3_ppr_allowed_per_game": 16.973333333333333,
+    "opponent_last3_matchup_rank": 13
   },
   {
     "season": 2026,
@@ -1128,10 +1164,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 12.5,
-    "opponent_matchup_rank": 17,
-    "opponent_last3_ppr_allowed_per_game": 9.6,
-    "opponent_last3_matchup_rank": 18
+    "opponent_ppr_allowed_per_game": 13.227272727272727,
+    "opponent_matchup_rank": 14,
+    "opponent_last3_ppr_allowed_per_game": 15.05,
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -1149,7 +1185,7 @@
     "opponent_ppr_allowed_per_game": 34.17272727272727,
     "opponent_matchup_rank": 7,
     "opponent_last3_ppr_allowed_per_game": 26.1,
-    "opponent_last3_matchup_rank": 24
+    "opponent_last3_matchup_rank": 22
   },
   {
     "season": 2026,
@@ -1164,10 +1200,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 10.042,
+    "opponent_ppr_allowed_per_game": 9.738181818181818,
     "opponent_matchup_rank": 32,
-    "opponent_last3_ppr_allowed_per_game": 16.61,
-    "opponent_last3_matchup_rank": 16
+    "opponent_last3_ppr_allowed_per_game": 13.306666666666667,
+    "opponent_last3_matchup_rank": 25
   },
   {
     "season": 2026,
@@ -1182,10 +1218,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 27.77,
+    "opponent_ppr_allowed_per_game": 26.91818181818182,
     "opponent_matchup_rank": 28,
-    "opponent_last3_ppr_allowed_per_game": 37.699999999999996,
-    "opponent_last3_matchup_rank": 9
+    "opponent_last3_ppr_allowed_per_game": 31.266666666666666,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -1200,10 +1236,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 23.64,
-    "opponent_matchup_rank": 10,
-    "opponent_last3_ppr_allowed_per_game": 28.1,
-    "opponent_last3_matchup_rank": 10
+    "opponent_ppr_allowed_per_game": 25.6,
+    "opponent_matchup_rank": 6,
+    "opponent_last3_ppr_allowed_per_game": 33.800000000000004,
+    "opponent_last3_matchup_rank": 3
   },
   {
     "season": 2026,
@@ -1222,6 +1258,24 @@
     "opponent_matchup_rank": 29,
     "opponent_last3_ppr_allowed_per_game": 13.65333333333333,
     "opponent_last3_matchup_rank": 23
+  },
+  {
+    "season": 2026,
+    "through_week": 12,
+    "upcoming_week": 13,
+    "player_id": "00-0041106",
+    "player_name": "C.Williams",
+    "position": "WR",
+    "team": "JAC",
+    "opponent": "CHI",
+    "home_away": "AWAY",
+    "game_date": "2026-12-06",
+    "bye": false,
+    "matchup_available": true,
+    "opponent_ppr_allowed_per_game": 31.127272727272725,
+    "opponent_matchup_rank": 17,
+    "opponent_last3_ppr_allowed_per_game": 35.7,
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -1255,7 +1309,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 26.70909090909091,
-    "opponent_matchup_rank": 3,
+    "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 31.7,
     "opponent_last3_matchup_rank": 5
   },
@@ -1290,9 +1344,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 11.129999999999999,
-    "opponent_matchup_rank": 24,
-    "opponent_last3_ppr_allowed_per_game": 16.7,
+    "opponent_ppr_allowed_per_game": 11.818181818181818,
+    "opponent_matchup_rank": 21,
+    "opponent_last3_ppr_allowed_per_game": 17.366666666666667,
     "opponent_last3_matchup_rank": 4
   },
   {
@@ -1309,7 +1363,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 11.418181818181818,
-    "opponent_matchup_rank": 22,
+    "opponent_matchup_rank": 23,
     "opponent_last3_ppr_allowed_per_game": 7.966666666666666,
     "opponent_last3_matchup_rank": 24
   },
@@ -1327,9 +1381,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 27.854545454545452,
-    "opponent_matchup_rank": 27,
+    "opponent_matchup_rank": 25,
     "opponent_last3_ppr_allowed_per_game": 29.1,
-    "opponent_last3_matchup_rank": 19
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -1344,10 +1398,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 13.972,
-    "opponent_matchup_rank": 24,
-    "opponent_last3_ppr_allowed_per_game": 19.93,
-    "opponent_last3_matchup_rank": 11
+    "opponent_ppr_allowed_per_game": 14.92181818181818,
+    "opponent_matchup_rank": 23,
+    "opponent_last3_ppr_allowed_per_game": 21.426666666666666,
+    "opponent_last3_matchup_rank": 4
   },
   {
     "season": 2026,
@@ -1362,10 +1416,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.596,
-    "opponent_matchup_rank": 13,
-    "opponent_last3_ppr_allowed_per_game": 24.2,
-    "opponent_last3_matchup_rank": 26
+    "opponent_ppr_allowed_per_game": 31.123636363636365,
+    "opponent_matchup_rank": 18,
+    "opponent_last3_ppr_allowed_per_game": 21.599999999999998,
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -1380,10 +1434,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 19.830000000000002,
-    "opponent_matchup_rank": 26,
-    "opponent_last3_ppr_allowed_per_game": 15.1,
-    "opponent_last3_matchup_rank": 27
+    "opponent_ppr_allowed_per_game": 19.336363636363636,
+    "opponent_matchup_rank": 27,
+    "opponent_last3_ppr_allowed_per_game": 14.866666666666667,
+    "opponent_last3_matchup_rank": 30
   },
   {
     "season": 2026,
@@ -1398,10 +1452,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 18.868000000000002,
-    "opponent_matchup_rank": 8,
-    "opponent_last3_ppr_allowed_per_game": 18.560000000000002,
-    "opponent_last3_matchup_rank": 12
+    "opponent_ppr_allowed_per_game": 17.667272727272728,
+    "opponent_matchup_rank": 12,
+    "opponent_last3_ppr_allowed_per_game": 14.26,
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -1416,10 +1470,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.75,
+    "opponent_ppr_allowed_per_game": 22.145454545454545,
     "opponent_matchup_rank": 32,
-    "opponent_last3_ppr_allowed_per_game": 9.0,
-    "opponent_last3_matchup_rank": 32
+    "opponent_last3_ppr_allowed_per_game": 17.549999999999997,
+    "opponent_last3_matchup_rank": 31
   },
   {
     "season": 2026,
@@ -1470,10 +1524,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.596,
-    "opponent_matchup_rank": 13,
-    "opponent_last3_ppr_allowed_per_game": 24.2,
-    "opponent_last3_matchup_rank": 26
+    "opponent_ppr_allowed_per_game": 31.123636363636365,
+    "opponent_matchup_rank": 18,
+    "opponent_last3_ppr_allowed_per_game": 21.599999999999998,
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -1488,10 +1542,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 15.12,
-    "opponent_matchup_rank": 8,
-    "opponent_last3_ppr_allowed_per_game": 11.8,
-    "opponent_last3_matchup_rank": 11
+    "opponent_ppr_allowed_per_game": 13.918181818181818,
+    "opponent_matchup_rank": 13,
+    "opponent_last3_ppr_allowed_per_game": 8.5,
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -1507,9 +1561,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 18.94727272727273,
-    "opponent_matchup_rank": 7,
+    "opponent_matchup_rank": 6,
     "opponent_last3_ppr_allowed_per_game": 20.759999999999998,
-    "opponent_last3_matchup_rank": 7
+    "opponent_last3_matchup_rank": 5
   },
   {
     "season": 2026,
@@ -1524,10 +1578,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.536363636363635,
-    "opponent_matchup_rank": 13,
-    "opponent_last3_ppr_allowed_per_game": 30.0,
-    "opponent_last3_matchup_rank": 7
+    "opponent_ppr_allowed_per_game": 22.675,
+    "opponent_matchup_rank": 14,
+    "opponent_last3_ppr_allowed_per_game": 28.066666666666666,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -1545,7 +1599,7 @@
     "opponent_ppr_allowed_per_game": 15.728,
     "opponent_matchup_rank": 22,
     "opponent_last3_ppr_allowed_per_game": 11.86,
-    "opponent_last3_matchup_rank": 26
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -1578,10 +1632,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 13.972,
-    "opponent_matchup_rank": 24,
-    "opponent_last3_ppr_allowed_per_game": 19.93,
-    "opponent_last3_matchup_rank": 11
+    "opponent_ppr_allowed_per_game": 14.92181818181818,
+    "opponent_matchup_rank": 23,
+    "opponent_last3_ppr_allowed_per_game": 21.426666666666666,
+    "opponent_last3_matchup_rank": 4
   },
   {
     "season": 2026,
@@ -1596,10 +1650,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.75,
+    "opponent_ppr_allowed_per_game": 22.145454545454545,
     "opponent_matchup_rank": 32,
-    "opponent_last3_ppr_allowed_per_game": 9.0,
-    "opponent_last3_matchup_rank": 32
+    "opponent_last3_ppr_allowed_per_game": 17.549999999999997,
+    "opponent_last3_matchup_rank": 31
   },
   {
     "season": 2026,
@@ -1614,9 +1668,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 33.989999999999995,
-    "opponent_matchup_rank": 9,
-    "opponent_last3_ppr_allowed_per_game": 60.5,
+    "opponent_ppr_allowed_per_game": 34.59090909090909,
+    "opponent_matchup_rank": 5,
+    "opponent_last3_ppr_allowed_per_game": 53.86666666666667,
     "opponent_last3_matchup_rank": 2
   },
   {
@@ -1633,7 +1687,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 15.01,
-    "opponent_matchup_rank": 10,
+    "opponent_matchup_rank": 9,
     "opponent_last3_ppr_allowed_per_game": 18.2,
     "opponent_last3_matchup_rank": 3
   },
@@ -1653,7 +1707,7 @@
     "opponent_ppr_allowed_per_game": 20.054545454545455,
     "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 6.733333333333333,
-    "opponent_last3_matchup_rank": 27
+    "opponent_last3_matchup_rank": 28
   },
   {
     "season": 2026,
@@ -1668,9 +1722,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.43,
+    "opponent_ppr_allowed_per_game": 20.0,
     "opponent_matchup_rank": 24,
-    "opponent_last3_ppr_allowed_per_game": 12.5,
+    "opponent_last3_ppr_allowed_per_game": 14.1,
     "opponent_last3_matchup_rank": 31
   },
   {
@@ -1686,10 +1740,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 12.959999999999999,
+    "opponent_ppr_allowed_per_game": 12.881818181818181,
     "opponent_matchup_rank": 15,
-    "opponent_last3_ppr_allowed_per_game": 14.5,
-    "opponent_last3_matchup_rank": 6
+    "opponent_last3_ppr_allowed_per_game": 13.700000000000001,
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -1704,10 +1758,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.596,
-    "opponent_matchup_rank": 13,
-    "opponent_last3_ppr_allowed_per_game": 24.2,
-    "opponent_last3_matchup_rank": 26
+    "opponent_ppr_allowed_per_game": 31.123636363636365,
+    "opponent_matchup_rank": 18,
+    "opponent_last3_ppr_allowed_per_game": 21.599999999999998,
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -1723,9 +1777,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 27.854545454545452,
-    "opponent_matchup_rank": 27,
+    "opponent_matchup_rank": 25,
     "opponent_last3_ppr_allowed_per_game": 29.1,
-    "opponent_last3_matchup_rank": 19
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -1741,9 +1795,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 33.74363636363636,
-    "opponent_matchup_rank": 10,
+    "opponent_matchup_rank": 8,
     "opponent_last3_ppr_allowed_per_game": 29.833333333333332,
-    "opponent_last3_matchup_rank": 18
+    "opponent_last3_matchup_rank": 20
   },
   {
     "season": 2026,
@@ -1758,10 +1812,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 27.919999999999998,
-    "opponent_matchup_rank": 2,
-    "opponent_last3_ppr_allowed_per_game": 27.1,
-    "opponent_last3_matchup_rank": 12
+    "opponent_ppr_allowed_per_game": 26.327272727272728,
+    "opponent_matchup_rank": 3,
+    "opponent_last3_ppr_allowed_per_game": 21.533333333333335,
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -1776,10 +1830,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 35.230000000000004,
-    "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 28.75,
-    "opponent_last3_matchup_rank": 20
+    "opponent_ppr_allowed_per_game": 33.5,
+    "opponent_matchup_rank": 11,
+    "opponent_last3_ppr_allowed_per_game": 24.566666666666666,
+    "opponent_last3_matchup_rank": 26
   },
   {
     "season": 2026,
@@ -1794,10 +1848,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 12.86,
-    "opponent_matchup_rank": 16,
-    "opponent_last3_ppr_allowed_per_game": 9.4,
-    "opponent_last3_matchup_rank": 19
+    "opponent_ppr_allowed_per_game": 12.2,
+    "opponent_matchup_rank": 17,
+    "opponent_last3_ppr_allowed_per_game": 8.133333333333333,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -1833,7 +1887,7 @@
     "opponent_ppr_allowed_per_game": 34.17272727272727,
     "opponent_matchup_rank": 7,
     "opponent_last3_ppr_allowed_per_game": 26.1,
-    "opponent_last3_matchup_rank": 24
+    "opponent_last3_matchup_rank": 22
   },
   {
     "season": 2026,
@@ -1849,9 +1903,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 22.90909090909091,
-    "opponent_matchup_rank": 12,
+    "opponent_matchup_rank": 13,
     "opponent_last3_ppr_allowed_per_game": 35.1,
-    "opponent_last3_matchup_rank": 3
+    "opponent_last3_matchup_rank": 2
   },
   {
     "season": 2026,
@@ -1866,10 +1920,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 18.34,
-    "opponent_matchup_rank": 28,
-    "opponent_last3_ppr_allowed_per_game": 15.05,
-    "opponent_last3_matchup_rank": 28
+    "opponent_ppr_allowed_per_game": 19.836363636363636,
+    "opponent_matchup_rank": 25,
+    "opponent_last3_ppr_allowed_per_game": 21.633333333333336,
+    "opponent_last3_matchup_rank": 20
   },
   {
     "season": 2026,
@@ -1884,10 +1938,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 28.43,
-    "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 16.5,
-    "opponent_last3_matchup_rank": 31
+    "opponent_ppr_allowed_per_game": 27.572727272727274,
+    "opponent_matchup_rank": 26,
+    "opponent_last3_ppr_allowed_per_game": 17.333333333333332,
+    "opponent_last3_matchup_rank": 32
   },
   {
     "season": 2026,
@@ -1902,10 +1956,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 18.14,
-    "opponent_matchup_rank": 29,
-    "opponent_last3_ppr_allowed_per_game": 14.9,
-    "opponent_last3_matchup_rank": 29
+    "opponent_ppr_allowed_per_game": 19.045454545454547,
+    "opponent_matchup_rank": 28,
+    "opponent_last3_ppr_allowed_per_game": 19.3,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -1920,10 +1974,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 25.009999999999998,
-    "opponent_matchup_rank": 7,
-    "opponent_last3_ppr_allowed_per_game": 28.9,
-    "opponent_last3_matchup_rank": 9
+    "opponent_ppr_allowed_per_game": 23.70909090909091,
+    "opponent_matchup_rank": 9,
+    "opponent_last3_ppr_allowed_per_game": 22.833333333333332,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -1956,10 +2010,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 31.1,
-    "opponent_matchup_rank": 19,
-    "opponent_last3_ppr_allowed_per_game": 45.3,
-    "opponent_last3_matchup_rank": 5
+    "opponent_ppr_allowed_per_game": 28.7,
+    "opponent_matchup_rank": 24,
+    "opponent_last3_ppr_allowed_per_game": 25.0,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -1975,9 +2029,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 15.090909090909092,
-    "opponent_matchup_rank": 9,
+    "opponent_matchup_rank": 7,
     "opponent_last3_ppr_allowed_per_game": 10.133333333333335,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 18
   },
   {
     "season": 2026,
@@ -1992,10 +2046,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 10.64,
+    "opponent_ppr_allowed_per_game": 10.254545454545454,
     "opponent_matchup_rank": 26,
-    "opponent_last3_ppr_allowed_per_game": 12.149999999999999,
-    "opponent_last3_matchup_rank": 10
+    "opponent_last3_ppr_allowed_per_game": 10.233333333333333,
+    "opponent_last3_matchup_rank": 17
   },
   {
     "season": 2026,
@@ -2010,10 +2064,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 28.43,
-    "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 16.5,
-    "opponent_last3_matchup_rank": 31
+    "opponent_ppr_allowed_per_game": 27.572727272727274,
+    "opponent_matchup_rank": 26,
+    "opponent_last3_ppr_allowed_per_game": 17.333333333333332,
+    "opponent_last3_matchup_rank": 32
   },
   {
     "season": 2026,
@@ -2028,10 +2082,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 12.959999999999999,
+    "opponent_ppr_allowed_per_game": 12.881818181818181,
     "opponent_matchup_rank": 15,
-    "opponent_last3_ppr_allowed_per_game": 14.5,
-    "opponent_last3_matchup_rank": 6
+    "opponent_last3_ppr_allowed_per_game": 13.700000000000001,
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -2046,10 +2100,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 10.64,
+    "opponent_ppr_allowed_per_game": 10.254545454545454,
     "opponent_matchup_rank": 26,
-    "opponent_last3_ppr_allowed_per_game": 12.149999999999999,
-    "opponent_last3_matchup_rank": 10
+    "opponent_last3_ppr_allowed_per_game": 10.233333333333333,
+    "opponent_last3_matchup_rank": 17
   },
   {
     "season": 2026,
@@ -2067,7 +2121,7 @@
     "opponent_ppr_allowed_per_game": 39.96666666666666,
     "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 55.4,
-    "opponent_last3_matchup_rank": 3
+    "opponent_last3_matchup_rank": 1
   },
   {
     "season": 2026,
@@ -2083,9 +2137,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 21.092727272727274,
-    "opponent_matchup_rank": 3,
+    "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 18.18,
-    "opponent_last3_matchup_rank": 13
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -2101,9 +2155,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 22.5,
-    "opponent_matchup_rank": 14,
+    "opponent_matchup_rank": 16,
     "opponent_last3_ppr_allowed_per_game": 17.133333333333336,
-    "opponent_last3_matchup_rank": 26
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -2118,10 +2172,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 26.7,
+    "opponent_ppr_allowed_per_game": 26.827272727272728,
     "opponent_matchup_rank": 29,
-    "opponent_last3_ppr_allowed_per_game": 31.150000000000002,
-    "opponent_last3_matchup_rank": 17
+    "opponent_last3_ppr_allowed_per_game": 30.133333333333336,
+    "opponent_last3_matchup_rank": 19
   },
   {
     "season": 2026,
@@ -2136,10 +2190,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.25,
-    "opponent_matchup_rank": 15,
-    "opponent_last3_ppr_allowed_per_game": 24.8,
-    "opponent_last3_matchup_rank": 17
+    "opponent_ppr_allowed_per_game": 23.263636363636365,
+    "opponent_matchup_rank": 12,
+    "opponent_last3_ppr_allowed_per_game": 27.666666666666668,
+    "opponent_last3_matchup_rank": 10
   },
   {
     "season": 2026,
@@ -2172,10 +2226,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 17.688,
+    "opponent_ppr_allowed_per_game": 17.39818181818182,
     "opponent_matchup_rank": 30,
-    "opponent_last3_ppr_allowed_per_game": 17.75,
-    "opponent_last3_matchup_rank": 23
+    "opponent_last3_ppr_allowed_per_game": 16.666666666666668,
+    "opponent_last3_matchup_rank": 29
   },
   {
     "season": 2026,
@@ -2226,10 +2280,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 39.06,
-    "opponent_matchup_rank": 3,
-    "opponent_last3_ppr_allowed_per_game": 44.7,
-    "opponent_last3_matchup_rank": 6
+    "opponent_ppr_allowed_per_game": 37.67272727272727,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 34.25,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -2247,7 +2301,7 @@
     "opponent_ppr_allowed_per_game": 12.606,
     "opponent_matchup_rank": 28,
     "opponent_last3_ppr_allowed_per_game": 20.36,
-    "opponent_last3_matchup_rank": 10
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -2262,10 +2316,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 34.1,
-    "opponent_matchup_rank": 8,
-    "opponent_last3_ppr_allowed_per_game": 24.35,
-    "opponent_last3_matchup_rank": 25
+    "opponent_ppr_allowed_per_game": 33.60909090909091,
+    "opponent_matchup_rank": 10,
+    "opponent_last3_ppr_allowed_per_game": 25.8,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -2280,10 +2334,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 10.788,
+    "opponent_ppr_allowed_per_game": 11.334545454545456,
     "opponent_matchup_rank": 31,
-    "opponent_last3_ppr_allowed_per_game": 13.92,
-    "opponent_last3_matchup_rank": 22
+    "opponent_last3_ppr_allowed_per_game": 15.36,
+    "opponent_last3_matchup_rank": 17
   },
   {
     "season": 2026,
@@ -2298,9 +2352,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 33.989999999999995,
-    "opponent_matchup_rank": 9,
-    "opponent_last3_ppr_allowed_per_game": 60.5,
+    "opponent_ppr_allowed_per_game": 34.59090909090909,
+    "opponent_matchup_rank": 5,
+    "opponent_last3_ppr_allowed_per_game": 53.86666666666667,
     "opponent_last3_matchup_rank": 2
   },
   {
@@ -2316,10 +2370,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 17.38181818181818,
-    "opponent_matchup_rank": 3,
-    "opponent_last3_ppr_allowed_per_game": 26.599999999999998,
-    "opponent_last3_matchup_rank": 1
+    "opponent_ppr_allowed_per_game": 16.5,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 20.0,
+    "opponent_last3_matchup_rank": 2
   },
   {
     "season": 2026,
@@ -2334,10 +2388,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 10.27,
-    "opponent_matchup_rank": 27,
-    "opponent_last3_ppr_allowed_per_game": 5.7,
-    "opponent_last3_matchup_rank": 31
+    "opponent_ppr_allowed_per_game": 9.336363636363636,
+    "opponent_matchup_rank": 32,
+    "opponent_last3_ppr_allowed_per_game": 2.85,
+    "opponent_last3_matchup_rank": 32
   },
   {
     "season": 2026,
@@ -2353,7 +2407,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 11.418181818181818,
-    "opponent_matchup_rank": 22,
+    "opponent_matchup_rank": 23,
     "opponent_last3_ppr_allowed_per_game": 7.966666666666666,
     "opponent_last3_matchup_rank": 24
   },
@@ -2370,10 +2424,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.536363636363635,
-    "opponent_matchup_rank": 13,
-    "opponent_last3_ppr_allowed_per_game": 30.0,
-    "opponent_last3_matchup_rank": 7
+    "opponent_ppr_allowed_per_game": 22.675,
+    "opponent_matchup_rank": 14,
+    "opponent_last3_ppr_allowed_per_game": 28.066666666666666,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -2388,10 +2442,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.36,
+    "opponent_ppr_allowed_per_game": 20.20909090909091,
     "opponent_matchup_rank": 1,
-    "opponent_last3_ppr_allowed_per_game": 25.7,
-    "opponent_last3_matchup_rank": 2
+    "opponent_last3_ppr_allowed_per_game": 23.366666666666664,
+    "opponent_last3_matchup_rank": 1
   },
   {
     "season": 2026,
@@ -2427,7 +2481,7 @@
     "opponent_ppr_allowed_per_game": 21.663636363636364,
     "opponent_matchup_rank": 18,
     "opponent_last3_ppr_allowed_per_game": 25.599999999999998,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -2460,10 +2514,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.690909090909095,
-    "opponent_matchup_rank": 12,
-    "opponent_last3_ppr_allowed_per_game": 34.75,
-    "opponent_last3_matchup_rank": 13
+    "opponent_ppr_allowed_per_game": 31.933333333333334,
+    "opponent_matchup_rank": 16,
+    "opponent_last3_ppr_allowed_per_game": 31.03333333333333,
+    "opponent_last3_matchup_rank": 18
   },
   {
     "season": 2026,
@@ -2478,9 +2532,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 33.989999999999995,
-    "opponent_matchup_rank": 9,
-    "opponent_last3_ppr_allowed_per_game": 60.5,
+    "opponent_ppr_allowed_per_game": 34.59090909090909,
+    "opponent_matchup_rank": 5,
+    "opponent_last3_ppr_allowed_per_game": 53.86666666666667,
     "opponent_last3_matchup_rank": 2
   },
   {
@@ -2496,10 +2550,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 9.98,
-    "opponent_matchup_rank": 29,
-    "opponent_last3_ppr_allowed_per_game": 9.65,
-    "opponent_last3_matchup_rank": 17
+    "opponent_ppr_allowed_per_game": 9.954545454545455,
+    "opponent_matchup_rank": 28,
+    "opponent_last3_ppr_allowed_per_game": 9.666666666666666,
+    "opponent_last3_matchup_rank": 19
   },
   {
     "season": 2026,
@@ -2514,10 +2568,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 9.68,
-    "opponent_matchup_rank": 32,
-    "opponent_last3_ppr_allowed_per_game": 11.249999999999998,
-    "opponent_last3_matchup_rank": 12
+    "opponent_ppr_allowed_per_game": 9.618181818181817,
+    "opponent_matchup_rank": 31,
+    "opponent_last3_ppr_allowed_per_game": 10.499999999999998,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -2550,10 +2604,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.36,
+    "opponent_ppr_allowed_per_game": 20.20909090909091,
     "opponent_matchup_rank": 1,
-    "opponent_last3_ppr_allowed_per_game": 25.7,
-    "opponent_last3_matchup_rank": 2
+    "opponent_last3_ppr_allowed_per_game": 23.366666666666664,
+    "opponent_last3_matchup_rank": 1
   },
   {
     "season": 2026,
@@ -2571,7 +2625,7 @@
     "opponent_ppr_allowed_per_game": 21.663636363636364,
     "opponent_matchup_rank": 18,
     "opponent_last3_ppr_allowed_per_game": 25.599999999999998,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -2586,10 +2640,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 27.77,
+    "opponent_ppr_allowed_per_game": 26.91818181818182,
     "opponent_matchup_rank": 28,
-    "opponent_last3_ppr_allowed_per_game": 37.699999999999996,
-    "opponent_last3_matchup_rank": 9
+    "opponent_last3_ppr_allowed_per_game": 31.266666666666666,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -2605,7 +2659,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 15.01,
-    "opponent_matchup_rank": 10,
+    "opponent_matchup_rank": 9,
     "opponent_last3_ppr_allowed_per_game": 18.2,
     "opponent_last3_matchup_rank": 3
   },
@@ -2622,10 +2676,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 35.230000000000004,
-    "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 28.75,
-    "opponent_last3_matchup_rank": 20
+    "opponent_ppr_allowed_per_game": 33.5,
+    "opponent_matchup_rank": 11,
+    "opponent_last3_ppr_allowed_per_game": 24.566666666666666,
+    "opponent_last3_matchup_rank": 26
   },
   {
     "season": 2026,
@@ -2641,9 +2695,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 15.090909090909092,
-    "opponent_matchup_rank": 9,
+    "opponent_matchup_rank": 7,
     "opponent_last3_ppr_allowed_per_game": 10.133333333333335,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 18
   },
   {
     "season": 2026,
@@ -2667,6 +2721,24 @@
     "season": 2026,
     "through_week": 12,
     "upcoming_week": 13,
+    "player_id": "00-0041277",
+    "player_name": "D.Booth",
+    "position": "RB",
+    "team": "IND",
+    "opponent": null,
+    "home_away": null,
+    "game_date": null,
+    "bye": true,
+    "matchup_available": false,
+    "opponent_ppr_allowed_per_game": null,
+    "opponent_matchup_rank": null,
+    "opponent_last3_ppr_allowed_per_game": null,
+    "opponent_last3_matchup_rank": null
+  },
+  {
+    "season": 2026,
+    "through_week": 12,
+    "upcoming_week": 13,
     "player_id": "00-0035689",
     "player_name": "D.Knox",
     "position": "TE",
@@ -2676,10 +2748,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 10.27,
-    "opponent_matchup_rank": 27,
-    "opponent_last3_ppr_allowed_per_game": 5.7,
-    "opponent_last3_matchup_rank": 31
+    "opponent_ppr_allowed_per_game": 9.336363636363636,
+    "opponent_matchup_rank": 32,
+    "opponent_last3_ppr_allowed_per_game": 2.85,
+    "opponent_last3_matchup_rank": 32
   },
   {
     "season": 2026,
@@ -2712,10 +2784,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 35.43,
-    "opponent_matchup_rank": 5,
-    "opponent_last3_ppr_allowed_per_game": 52.2,
-    "opponent_last3_matchup_rank": 4
+    "opponent_ppr_allowed_per_game": 34.43636363636364,
+    "opponent_matchup_rank": 6,
+    "opponent_last3_ppr_allowed_per_game": 38.35,
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -2748,10 +2820,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.690909090909095,
-    "opponent_matchup_rank": 12,
-    "opponent_last3_ppr_allowed_per_game": 34.75,
-    "opponent_last3_matchup_rank": 13
+    "opponent_ppr_allowed_per_game": 31.933333333333334,
+    "opponent_matchup_rank": 16,
+    "opponent_last3_ppr_allowed_per_game": 31.03333333333333,
+    "opponent_last3_matchup_rank": 18
   },
   {
     "season": 2026,
@@ -2767,9 +2839,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 18.78181818181818,
-    "opponent_matchup_rank": 27,
+    "opponent_matchup_rank": 29,
     "opponent_last3_ppr_allowed_per_game": 17.166666666666668,
-    "opponent_last3_matchup_rank": 25
+    "opponent_last3_matchup_rank": 26
   },
   {
     "season": 2026,
@@ -2787,7 +2859,7 @@
     "opponent_ppr_allowed_per_game": 28.2,
     "opponent_matchup_rank": 1,
     "opponent_last3_ppr_allowed_per_game": 30.8,
-    "opponent_last3_matchup_rank": 6
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -2802,10 +2874,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.53,
-    "opponent_matchup_rank": 14,
-    "opponent_last3_ppr_allowed_per_game": 42.1,
-    "opponent_last3_matchup_rank": 7
+    "opponent_ppr_allowed_per_game": 30.663636363636364,
+    "opponent_matchup_rank": 21,
+    "opponent_last3_ppr_allowed_per_game": 32.06666666666667,
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -2838,10 +2910,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.53,
-    "opponent_matchup_rank": 14,
-    "opponent_last3_ppr_allowed_per_game": 42.1,
-    "opponent_last3_matchup_rank": 7
+    "opponent_ppr_allowed_per_game": 30.663636363636364,
+    "opponent_matchup_rank": 21,
+    "opponent_last3_ppr_allowed_per_game": 32.06666666666667,
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -2859,7 +2931,7 @@
     "opponent_ppr_allowed_per_game": 28.2,
     "opponent_matchup_rank": 1,
     "opponent_last3_ppr_allowed_per_game": 30.8,
-    "opponent_last3_matchup_rank": 6
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -2874,10 +2946,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 30.21,
-    "opponent_matchup_rank": 23,
-    "opponent_last3_ppr_allowed_per_game": 27.8,
-    "opponent_last3_matchup_rank": 22
+    "opponent_ppr_allowed_per_game": 30.972727272727273,
+    "opponent_matchup_rank": 19,
+    "opponent_last3_ppr_allowed_per_game": 31.400000000000002,
+    "opponent_last3_matchup_rank": 15
   },
   {
     "season": 2026,
@@ -2895,7 +2967,7 @@
     "opponent_ppr_allowed_per_game": 30.82,
     "opponent_matchup_rank": 20,
     "opponent_last3_ppr_allowed_per_game": 34.0,
-    "opponent_last3_matchup_rank": 14
+    "opponent_last3_matchup_rank": 10
   },
   {
     "season": 2026,
@@ -2928,10 +3000,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 17.182,
-    "opponent_matchup_rank": 15,
-    "opponent_last3_ppr_allowed_per_game": 16.83,
-    "opponent_last3_matchup_rank": 14
+    "opponent_ppr_allowed_per_game": 16.82181818181818,
+    "opponent_matchup_rank": 14,
+    "opponent_last3_ppr_allowed_per_game": 15.626666666666665,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -2949,7 +3021,7 @@
     "opponent_ppr_allowed_per_game": 34.17272727272727,
     "opponent_matchup_rank": 7,
     "opponent_last3_ppr_allowed_per_game": 26.1,
-    "opponent_last3_matchup_rank": 24
+    "opponent_last3_matchup_rank": 22
   },
   {
     "season": 2026,
@@ -2983,9 +3055,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 38.36363636363637,
-    "opponent_matchup_rank": 4,
+    "opponent_matchup_rank": 3,
     "opponent_last3_ppr_allowed_per_game": 41.35,
-    "opponent_last3_matchup_rank": 8
+    "opponent_last3_matchup_rank": 5
   },
   {
     "season": 2026,
@@ -3000,10 +3072,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 19.830000000000002,
-    "opponent_matchup_rank": 26,
-    "opponent_last3_ppr_allowed_per_game": 15.1,
-    "opponent_last3_matchup_rank": 27
+    "opponent_ppr_allowed_per_game": 19.336363636363636,
+    "opponent_matchup_rank": 27,
+    "opponent_last3_ppr_allowed_per_game": 14.866666666666667,
+    "opponent_last3_matchup_rank": 30
   },
   {
     "season": 2026,
@@ -3036,10 +3108,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 31.1,
-    "opponent_matchup_rank": 19,
-    "opponent_last3_ppr_allowed_per_game": 45.3,
-    "opponent_last3_matchup_rank": 5
+    "opponent_ppr_allowed_per_game": 28.7,
+    "opponent_matchup_rank": 24,
+    "opponent_last3_ppr_allowed_per_game": 25.0,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -3054,10 +3126,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.690909090909095,
-    "opponent_matchup_rank": 12,
-    "opponent_last3_ppr_allowed_per_game": 34.75,
-    "opponent_last3_matchup_rank": 13
+    "opponent_ppr_allowed_per_game": 31.933333333333334,
+    "opponent_matchup_rank": 16,
+    "opponent_last3_ppr_allowed_per_game": 31.03333333333333,
+    "opponent_last3_matchup_rank": 18
   },
   {
     "season": 2026,
@@ -3073,9 +3145,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 33.74363636363636,
-    "opponent_matchup_rank": 10,
+    "opponent_matchup_rank": 8,
     "opponent_last3_ppr_allowed_per_game": 29.833333333333332,
-    "opponent_last3_matchup_rank": 18
+    "opponent_last3_matchup_rank": 20
   },
   {
     "season": 2026,
@@ -3111,7 +3183,7 @@
     "opponent_ppr_allowed_per_game": 21.345,
     "opponent_matchup_rank": 1,
     "opponent_last3_ppr_allowed_per_game": 28.206666666666667,
-    "opponent_last3_matchup_rank": 3
+    "opponent_last3_matchup_rank": 1
   },
   {
     "season": 2026,
@@ -3126,10 +3198,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 14.12,
-    "opponent_matchup_rank": 11,
-    "opponent_last3_ppr_allowed_per_game": 8.1,
-    "opponent_last3_matchup_rank": 23
+    "opponent_ppr_allowed_per_game": 14.5,
+    "opponent_matchup_rank": 10,
+    "opponent_last3_ppr_allowed_per_game": 13.2,
+    "opponent_last3_matchup_rank": 8
   },
   {
     "season": 2026,
@@ -3162,10 +3234,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 44.769999999999996,
+    "opponent_ppr_allowed_per_game": 43.11818181818182,
     "opponent_matchup_rank": 1,
-    "opponent_last3_ppr_allowed_per_game": 61.2,
-    "opponent_last3_matchup_rank": 1
+    "opponent_last3_ppr_allowed_per_game": 49.666666666666664,
+    "opponent_last3_matchup_rank": 3
   },
   {
     "season": 2026,
@@ -3198,10 +3270,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.759999999999998,
-    "opponent_matchup_rank": 22,
-    "opponent_last3_ppr_allowed_per_game": 21.05,
-    "opponent_last3_matchup_rank": 21
+    "opponent_ppr_allowed_per_game": 20.354545454545455,
+    "opponent_matchup_rank": 23,
+    "opponent_last3_ppr_allowed_per_game": 19.466666666666665,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -3216,10 +3288,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 17.38181818181818,
-    "opponent_matchup_rank": 3,
-    "opponent_last3_ppr_allowed_per_game": 26.599999999999998,
-    "opponent_last3_matchup_rank": 1
+    "opponent_ppr_allowed_per_game": 16.5,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 20.0,
+    "opponent_last3_matchup_rank": 2
   },
   {
     "season": 2026,
@@ -3252,10 +3324,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.03,
+    "opponent_ppr_allowed_per_game": 21.30909090909091,
     "opponent_matchup_rank": 19,
-    "opponent_last3_ppr_allowed_per_game": 17.45,
-    "opponent_last3_matchup_rank": 24
+    "opponent_last3_ppr_allowed_per_game": 19.666666666666668,
+    "opponent_last3_matchup_rank": 22
   },
   {
     "season": 2026,
@@ -3288,10 +3360,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 17.38181818181818,
-    "opponent_matchup_rank": 3,
-    "opponent_last3_ppr_allowed_per_game": 26.599999999999998,
-    "opponent_last3_matchup_rank": 1
+    "opponent_ppr_allowed_per_game": 16.5,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 20.0,
+    "opponent_last3_matchup_rank": 2
   },
   {
     "season": 2026,
@@ -3306,10 +3378,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.596,
-    "opponent_matchup_rank": 13,
-    "opponent_last3_ppr_allowed_per_game": 24.2,
-    "opponent_last3_matchup_rank": 26
+    "opponent_ppr_allowed_per_game": 31.123636363636365,
+    "opponent_matchup_rank": 18,
+    "opponent_last3_ppr_allowed_per_game": 21.599999999999998,
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -3325,9 +3397,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 11.533333333333333,
-    "opponent_matchup_rank": 21,
+    "opponent_matchup_rank": 22,
     "opponent_last3_ppr_allowed_per_game": 6.733333333333333,
-    "opponent_last3_matchup_rank": 27
+    "opponent_last3_matchup_rank": 28
   },
   {
     "season": 2026,
@@ -3343,7 +3415,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 9.945454545454545,
-    "opponent_matchup_rank": 30,
+    "opponent_matchup_rank": 29,
     "opponent_last3_ppr_allowed_per_game": 8.35,
     "opponent_last3_matchup_rank": 22
   },
@@ -3360,10 +3432,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.536363636363635,
-    "opponent_matchup_rank": 13,
-    "opponent_last3_ppr_allowed_per_game": 30.0,
-    "opponent_last3_matchup_rank": 7
+    "opponent_ppr_allowed_per_game": 22.675,
+    "opponent_matchup_rank": 14,
+    "opponent_last3_ppr_allowed_per_game": 28.066666666666666,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -3378,10 +3450,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.690909090909095,
-    "opponent_matchup_rank": 12,
-    "opponent_last3_ppr_allowed_per_game": 34.75,
-    "opponent_last3_matchup_rank": 13
+    "opponent_ppr_allowed_per_game": 31.933333333333334,
+    "opponent_matchup_rank": 16,
+    "opponent_last3_ppr_allowed_per_game": 31.03333333333333,
+    "opponent_last3_matchup_rank": 18
   },
   {
     "season": 2026,
@@ -3415,9 +3487,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 25.958333333333332,
-    "opponent_matchup_rank": 5,
+    "opponent_matchup_rank": 4,
     "opponent_last3_ppr_allowed_per_game": 26.433333333333334,
-    "opponent_last3_matchup_rank": 13
+    "opponent_last3_matchup_rank": 11
   },
   {
     "season": 2026,
@@ -3435,7 +3507,7 @@
     "opponent_ppr_allowed_per_game": 21.663636363636364,
     "opponent_matchup_rank": 18,
     "opponent_last3_ppr_allowed_per_game": 25.599999999999998,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -3450,10 +3522,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 35.230000000000004,
-    "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 28.75,
-    "opponent_last3_matchup_rank": 20
+    "opponent_ppr_allowed_per_game": 33.5,
+    "opponent_matchup_rank": 11,
+    "opponent_last3_ppr_allowed_per_game": 24.566666666666666,
+    "opponent_last3_matchup_rank": 26
   },
   {
     "season": 2026,
@@ -3487,9 +3559,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 11.533333333333333,
-    "opponent_matchup_rank": 21,
+    "opponent_matchup_rank": 22,
     "opponent_last3_ppr_allowed_per_game": 6.733333333333333,
-    "opponent_last3_matchup_rank": 27
+    "opponent_last3_matchup_rank": 28
   },
   {
     "season": 2026,
@@ -3504,10 +3576,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 14.12,
-    "opponent_matchup_rank": 11,
-    "opponent_last3_ppr_allowed_per_game": 8.1,
-    "opponent_last3_matchup_rank": 23
+    "opponent_ppr_allowed_per_game": 14.5,
+    "opponent_matchup_rank": 10,
+    "opponent_last3_ppr_allowed_per_game": 13.2,
+    "opponent_last3_matchup_rank": 8
   },
   {
     "season": 2026,
@@ -3522,10 +3594,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 15.45,
-    "opponent_matchup_rank": 7,
-    "opponent_last3_ppr_allowed_per_game": 6.5,
-    "opponent_last3_matchup_rank": 30
+    "opponent_ppr_allowed_per_game": 15.036363636363637,
+    "opponent_matchup_rank": 8,
+    "opponent_last3_ppr_allowed_per_game": 7.966666666666666,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -3543,7 +3615,7 @@
     "opponent_ppr_allowed_per_game": 20.79090909090909,
     "opponent_matchup_rank": 21,
     "opponent_last3_ppr_allowed_per_game": 24.499999999999996,
-    "opponent_last3_matchup_rank": 18
+    "opponent_last3_matchup_rank": 13
   },
   {
     "season": 2026,
@@ -3558,10 +3630,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 9.68,
-    "opponent_matchup_rank": 32,
-    "opponent_last3_ppr_allowed_per_game": 11.249999999999998,
-    "opponent_last3_matchup_rank": 12
+    "opponent_ppr_allowed_per_game": 9.618181818181817,
+    "opponent_matchup_rank": 31,
+    "opponent_last3_ppr_allowed_per_game": 10.499999999999998,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -3595,7 +3667,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 11.418181818181818,
-    "opponent_matchup_rank": 22,
+    "opponent_matchup_rank": 23,
     "opponent_last3_ppr_allowed_per_game": 7.966666666666666,
     "opponent_last3_matchup_rank": 24
   },
@@ -3612,10 +3684,28 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.080000000000002,
-    "opponent_matchup_rank": 16,
-    "opponent_last3_ppr_allowed_per_game": 50.6,
+    "opponent_ppr_allowed_per_game": 22.509090909090908,
+    "opponent_matchup_rank": 15,
+    "opponent_last3_ppr_allowed_per_game": 38.7,
     "opponent_last3_matchup_rank": 1
+  },
+  {
+    "season": 2026,
+    "through_week": 12,
+    "upcoming_week": 13,
+    "player_id": "00-0040259",
+    "player_name": "G.Larvadain",
+    "position": "WR",
+    "team": "BAL",
+    "opponent": null,
+    "home_away": null,
+    "game_date": null,
+    "bye": true,
+    "matchup_available": false,
+    "opponent_ppr_allowed_per_game": null,
+    "opponent_matchup_rank": null,
+    "opponent_last3_ppr_allowed_per_game": null,
+    "opponent_last3_matchup_rank": null
   },
   {
     "season": 2026,
@@ -3631,9 +3721,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 18.94727272727273,
-    "opponent_matchup_rank": 7,
+    "opponent_matchup_rank": 6,
     "opponent_last3_ppr_allowed_per_game": 20.759999999999998,
-    "opponent_last3_matchup_rank": 7
+    "opponent_last3_matchup_rank": 5
   },
   {
     "season": 2026,
@@ -3669,7 +3759,7 @@
     "opponent_ppr_allowed_per_game": 12.11,
     "opponent_matchup_rank": 19,
     "opponent_last3_ppr_allowed_per_game": 6.6,
-    "opponent_last3_matchup_rank": 29
+    "opponent_last3_matchup_rank": 30
   },
   {
     "season": 2026,
@@ -3703,9 +3793,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 25.958333333333332,
-    "opponent_matchup_rank": 5,
+    "opponent_matchup_rank": 4,
     "opponent_last3_ppr_allowed_per_game": 26.433333333333334,
-    "opponent_last3_matchup_rank": 13
+    "opponent_last3_matchup_rank": 11
   },
   {
     "season": 2026,
@@ -3720,10 +3810,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 12.15,
+    "opponent_ppr_allowed_per_game": 12.163636363636364,
     "opponent_matchup_rank": 18,
-    "opponent_last3_ppr_allowed_per_game": 12.6,
-    "opponent_last3_matchup_rank": 9
+    "opponent_last3_ppr_allowed_per_game": 12.5,
+    "opponent_last3_matchup_rank": 11
   },
   {
     "season": 2026,
@@ -3738,10 +3828,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.75,
+    "opponent_ppr_allowed_per_game": 22.145454545454545,
     "opponent_matchup_rank": 32,
-    "opponent_last3_ppr_allowed_per_game": 9.0,
-    "opponent_last3_matchup_rank": 32
+    "opponent_last3_ppr_allowed_per_game": 17.549999999999997,
+    "opponent_last3_matchup_rank": 31
   },
   {
     "season": 2026,
@@ -3756,10 +3846,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 34.1,
-    "opponent_matchup_rank": 8,
-    "opponent_last3_ppr_allowed_per_game": 24.35,
-    "opponent_last3_matchup_rank": 25
+    "opponent_ppr_allowed_per_game": 33.60909090909091,
+    "opponent_matchup_rank": 10,
+    "opponent_last3_ppr_allowed_per_game": 25.8,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -3774,10 +3864,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 17.38181818181818,
-    "opponent_matchup_rank": 3,
-    "opponent_last3_ppr_allowed_per_game": 26.599999999999998,
-    "opponent_last3_matchup_rank": 1
+    "opponent_ppr_allowed_per_game": 16.5,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 20.0,
+    "opponent_last3_matchup_rank": 2
   },
   {
     "season": 2026,
@@ -3792,10 +3882,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 39.06,
-    "opponent_matchup_rank": 3,
-    "opponent_last3_ppr_allowed_per_game": 44.7,
-    "opponent_last3_matchup_rank": 6
+    "opponent_ppr_allowed_per_game": 37.67272727272727,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 34.25,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -3811,7 +3901,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 16.754545454545454,
-    "opponent_matchup_rank": 4,
+    "opponent_matchup_rank": 3,
     "opponent_last3_ppr_allowed_per_game": 5.7,
     "opponent_last3_matchup_rank": 31
   },
@@ -3828,10 +3918,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 19.830000000000002,
-    "opponent_matchup_rank": 26,
-    "opponent_last3_ppr_allowed_per_game": 15.1,
-    "opponent_last3_matchup_rank": 27
+    "opponent_ppr_allowed_per_game": 19.336363636363636,
+    "opponent_matchup_rank": 27,
+    "opponent_last3_ppr_allowed_per_game": 14.866666666666667,
+    "opponent_last3_matchup_rank": 30
   },
   {
     "season": 2026,
@@ -3846,10 +3936,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.36,
+    "opponent_ppr_allowed_per_game": 20.20909090909091,
     "opponent_matchup_rank": 1,
-    "opponent_last3_ppr_allowed_per_game": 25.7,
-    "opponent_last3_matchup_rank": 2
+    "opponent_last3_ppr_allowed_per_game": 23.366666666666664,
+    "opponent_last3_matchup_rank": 1
   },
   {
     "season": 2026,
@@ -3864,10 +3954,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 15.12,
-    "opponent_matchup_rank": 8,
-    "opponent_last3_ppr_allowed_per_game": 11.8,
-    "opponent_last3_matchup_rank": 11
+    "opponent_ppr_allowed_per_game": 13.918181818181818,
+    "opponent_matchup_rank": 13,
+    "opponent_last3_ppr_allowed_per_game": 8.5,
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -3883,9 +3973,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 38.36363636363637,
-    "opponent_matchup_rank": 4,
+    "opponent_matchup_rank": 3,
     "opponent_last3_ppr_allowed_per_game": 41.35,
-    "opponent_last3_matchup_rank": 8
+    "opponent_last3_matchup_rank": 5
   },
   {
     "season": 2026,
@@ -3901,7 +3991,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 15.01,
-    "opponent_matchup_rank": 10,
+    "opponent_matchup_rank": 9,
     "opponent_last3_ppr_allowed_per_game": 18.2,
     "opponent_last3_matchup_rank": 3
   },
@@ -3937,7 +4027,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 9.945454545454545,
-    "opponent_matchup_rank": 30,
+    "opponent_matchup_rank": 29,
     "opponent_last3_ppr_allowed_per_game": 8.35,
     "opponent_last3_matchup_rank": 22
   },
@@ -3954,10 +4044,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 19.84,
-    "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 14.100000000000001,
-    "opponent_last3_matchup_rank": 30
+    "opponent_ppr_allowed_per_game": 19.827272727272728,
+    "opponent_matchup_rank": 26,
+    "opponent_last3_ppr_allowed_per_game": 16.900000000000002,
+    "opponent_last3_matchup_rank": 28
   },
   {
     "season": 2026,
@@ -3993,7 +4083,7 @@
     "opponent_ppr_allowed_per_game": 39.96666666666666,
     "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 55.4,
-    "opponent_last3_matchup_rank": 3
+    "opponent_last3_matchup_rank": 1
   },
   {
     "season": 2026,
@@ -4008,10 +4098,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 35.43,
-    "opponent_matchup_rank": 5,
-    "opponent_last3_ppr_allowed_per_game": 52.2,
-    "opponent_last3_matchup_rank": 4
+    "opponent_ppr_allowed_per_game": 34.43636363636364,
+    "opponent_matchup_rank": 6,
+    "opponent_last3_ppr_allowed_per_game": 38.35,
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -4026,10 +4116,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 30.21,
-    "opponent_matchup_rank": 23,
-    "opponent_last3_ppr_allowed_per_game": 27.8,
-    "opponent_last3_matchup_rank": 22
+    "opponent_ppr_allowed_per_game": 30.972727272727273,
+    "opponent_matchup_rank": 19,
+    "opponent_last3_ppr_allowed_per_game": 31.400000000000002,
+    "opponent_last3_matchup_rank": 15
   },
   {
     "season": 2026,
@@ -4062,10 +4152,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 12.86,
-    "opponent_matchup_rank": 16,
-    "opponent_last3_ppr_allowed_per_game": 9.4,
-    "opponent_last3_matchup_rank": 19
+    "opponent_ppr_allowed_per_game": 12.2,
+    "opponent_matchup_rank": 17,
+    "opponent_last3_ppr_allowed_per_game": 8.133333333333333,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -4098,10 +4188,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 19.84,
-    "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 14.100000000000001,
-    "opponent_last3_matchup_rank": 30
+    "opponent_ppr_allowed_per_game": 19.827272727272728,
+    "opponent_matchup_rank": 26,
+    "opponent_last3_ppr_allowed_per_game": 16.900000000000002,
+    "opponent_last3_matchup_rank": 28
   },
   {
     "season": 2026,
@@ -4116,10 +4206,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 28.43,
-    "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 16.5,
-    "opponent_last3_matchup_rank": 31
+    "opponent_ppr_allowed_per_game": 27.572727272727274,
+    "opponent_matchup_rank": 26,
+    "opponent_last3_ppr_allowed_per_game": 17.333333333333332,
+    "opponent_last3_matchup_rank": 32
   },
   {
     "season": 2026,
@@ -4134,10 +4224,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 16.25,
-    "opponent_matchup_rank": 20,
-    "opponent_last3_ppr_allowed_per_game": 21.490000000000002,
-    "opponent_last3_matchup_rank": 6
+    "opponent_ppr_allowed_per_game": 16.14,
+    "opponent_matchup_rank": 19,
+    "opponent_last3_ppr_allowed_per_game": 19.34,
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -4152,10 +4242,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 25.009999999999998,
-    "opponent_matchup_rank": 7,
-    "opponent_last3_ppr_allowed_per_game": 28.9,
-    "opponent_last3_matchup_rank": 9
+    "opponent_ppr_allowed_per_game": 23.70909090909091,
+    "opponent_matchup_rank": 9,
+    "opponent_last3_ppr_allowed_per_game": 22.833333333333332,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -4188,10 +4278,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 31.1,
-    "opponent_matchup_rank": 19,
-    "opponent_last3_ppr_allowed_per_game": 45.3,
-    "opponent_last3_matchup_rank": 5
+    "opponent_ppr_allowed_per_game": 28.7,
+    "opponent_matchup_rank": 24,
+    "opponent_last3_ppr_allowed_per_game": 25.0,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -4206,10 +4296,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 27.77,
+    "opponent_ppr_allowed_per_game": 26.91818181818182,
     "opponent_matchup_rank": 28,
-    "opponent_last3_ppr_allowed_per_game": 37.699999999999996,
-    "opponent_last3_matchup_rank": 9
+    "opponent_last3_ppr_allowed_per_game": 31.266666666666666,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -4224,10 +4314,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 25.68,
-    "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 35.7,
-    "opponent_last3_matchup_rank": 2
+    "opponent_ppr_allowed_per_game": 25.845454545454547,
+    "opponent_matchup_rank": 5,
+    "opponent_last3_ppr_allowed_per_game": 31.6,
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -4260,10 +4350,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 14.12,
-    "opponent_matchup_rank": 11,
-    "opponent_last3_ppr_allowed_per_game": 8.1,
-    "opponent_last3_matchup_rank": 23
+    "opponent_ppr_allowed_per_game": 14.5,
+    "opponent_matchup_rank": 10,
+    "opponent_last3_ppr_allowed_per_game": 13.2,
+    "opponent_last3_matchup_rank": 8
   },
   {
     "season": 2026,
@@ -4279,9 +4369,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 21.092727272727274,
-    "opponent_matchup_rank": 3,
+    "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 18.18,
-    "opponent_last3_matchup_rank": 13
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -4296,10 +4386,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 10.27,
-    "opponent_matchup_rank": 27,
-    "opponent_last3_ppr_allowed_per_game": 5.7,
-    "opponent_last3_matchup_rank": 31
+    "opponent_ppr_allowed_per_game": 9.336363636363636,
+    "opponent_matchup_rank": 32,
+    "opponent_last3_ppr_allowed_per_game": 2.85,
+    "opponent_last3_matchup_rank": 32
   },
   {
     "season": 2026,
@@ -4314,10 +4404,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 12.5,
-    "opponent_matchup_rank": 17,
-    "opponent_last3_ppr_allowed_per_game": 9.6,
-    "opponent_last3_matchup_rank": 18
+    "opponent_ppr_allowed_per_game": 13.227272727272727,
+    "opponent_matchup_rank": 14,
+    "opponent_last3_ppr_allowed_per_game": 15.05,
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -4332,10 +4422,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.53,
-    "opponent_matchup_rank": 14,
-    "opponent_last3_ppr_allowed_per_game": 42.1,
-    "opponent_last3_matchup_rank": 7
+    "opponent_ppr_allowed_per_game": 30.663636363636364,
+    "opponent_matchup_rank": 21,
+    "opponent_last3_ppr_allowed_per_game": 32.06666666666667,
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -4368,10 +4458,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 25.68,
-    "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 35.7,
-    "opponent_last3_matchup_rank": 2
+    "opponent_ppr_allowed_per_game": 25.845454545454547,
+    "opponent_matchup_rank": 5,
+    "opponent_last3_ppr_allowed_per_game": 31.6,
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -4404,10 +4494,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.25,
-    "opponent_matchup_rank": 15,
-    "opponent_last3_ppr_allowed_per_game": 24.8,
-    "opponent_last3_matchup_rank": 17
+    "opponent_ppr_allowed_per_game": 23.263636363636365,
+    "opponent_matchup_rank": 12,
+    "opponent_last3_ppr_allowed_per_game": 27.666666666666668,
+    "opponent_last3_matchup_rank": 10
   },
   {
     "season": 2026,
@@ -4423,9 +4513,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 25.958333333333332,
-    "opponent_matchup_rank": 5,
+    "opponent_matchup_rank": 4,
     "opponent_last3_ppr_allowed_per_game": 26.433333333333334,
-    "opponent_last3_matchup_rank": 13
+    "opponent_last3_matchup_rank": 11
   },
   {
     "season": 2026,
@@ -4440,10 +4530,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 44.769999999999996,
+    "opponent_ppr_allowed_per_game": 43.11818181818182,
     "opponent_matchup_rank": 1,
-    "opponent_last3_ppr_allowed_per_game": 61.2,
-    "opponent_last3_matchup_rank": 1
+    "opponent_last3_ppr_allowed_per_game": 49.666666666666664,
+    "opponent_last3_matchup_rank": 3
   },
   {
     "season": 2026,
@@ -4459,9 +4549,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 33.74363636363636,
-    "opponent_matchup_rank": 10,
+    "opponent_matchup_rank": 8,
     "opponent_last3_ppr_allowed_per_game": 29.833333333333332,
-    "opponent_last3_matchup_rank": 18
+    "opponent_last3_matchup_rank": 20
   },
   {
     "season": 2026,
@@ -4476,10 +4566,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.094,
-    "opponent_matchup_rank": 17,
-    "opponent_last3_ppr_allowed_per_game": 26.55,
-    "opponent_last3_matchup_rank": 23
+    "opponent_ppr_allowed_per_game": 33.303636363636365,
+    "opponent_matchup_rank": 12,
+    "opponent_last3_ppr_allowed_per_game": 32.833333333333336,
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -4494,10 +4584,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 25.68,
-    "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 35.7,
-    "opponent_last3_matchup_rank": 2
+    "opponent_ppr_allowed_per_game": 25.845454545454547,
+    "opponent_matchup_rank": 5,
+    "opponent_last3_ppr_allowed_per_game": 31.6,
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -4513,9 +4603,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 10.136363636363637,
-    "opponent_matchup_rank": 28,
+    "opponent_matchup_rank": 27,
     "opponent_last3_ppr_allowed_per_game": 6.8999999999999995,
-    "opponent_last3_matchup_rank": 26
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -4530,10 +4620,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 10.8,
+    "opponent_ppr_allowed_per_game": 11.181818181818182,
     "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 9.899999999999999,
-    "opponent_last3_matchup_rank": 16
+    "opponent_last3_ppr_allowed_per_game": 12.45,
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -4549,9 +4639,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 31.127272727272725,
-    "opponent_matchup_rank": 18,
+    "opponent_matchup_rank": 17,
     "opponent_last3_ppr_allowed_per_game": 35.7,
-    "opponent_last3_matchup_rank": 11
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -4566,10 +4656,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.759999999999998,
-    "opponent_matchup_rank": 22,
-    "opponent_last3_ppr_allowed_per_game": 21.05,
-    "opponent_last3_matchup_rank": 21
+    "opponent_ppr_allowed_per_game": 20.354545454545455,
+    "opponent_matchup_rank": 23,
+    "opponent_last3_ppr_allowed_per_game": 19.466666666666665,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -4585,9 +4675,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 38.36363636363637,
-    "opponent_matchup_rank": 4,
+    "opponent_matchup_rank": 3,
     "opponent_last3_ppr_allowed_per_game": 41.35,
-    "opponent_last3_matchup_rank": 8
+    "opponent_last3_matchup_rank": 5
   },
   {
     "season": 2026,
@@ -4602,10 +4692,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 27.77,
+    "opponent_ppr_allowed_per_game": 26.91818181818182,
     "opponent_matchup_rank": 28,
-    "opponent_last3_ppr_allowed_per_game": 37.699999999999996,
-    "opponent_last3_matchup_rank": 9
+    "opponent_last3_ppr_allowed_per_game": 31.266666666666666,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -4623,7 +4713,7 @@
     "opponent_ppr_allowed_per_game": 34.17272727272727,
     "opponent_matchup_rank": 7,
     "opponent_last3_ppr_allowed_per_game": 26.1,
-    "opponent_last3_matchup_rank": 24
+    "opponent_last3_matchup_rank": 22
   },
   {
     "season": 2026,
@@ -4638,10 +4728,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.16909090909091,
-    "opponent_matchup_rank": 2,
-    "opponent_last3_ppr_allowed_per_game": 22.26,
-    "opponent_last3_matchup_rank": 5
+    "opponent_ppr_allowed_per_game": 19.971666666666668,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 17.106666666666666,
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -4656,10 +4746,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 35.230000000000004,
-    "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 28.75,
-    "opponent_last3_matchup_rank": 20
+    "opponent_ppr_allowed_per_game": 33.5,
+    "opponent_matchup_rank": 11,
+    "opponent_last3_ppr_allowed_per_game": 24.566666666666666,
+    "opponent_last3_matchup_rank": 26
   },
   {
     "season": 2026,
@@ -4693,9 +4783,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 27.854545454545452,
-    "opponent_matchup_rank": 27,
+    "opponent_matchup_rank": 25,
     "opponent_last3_ppr_allowed_per_game": 29.1,
-    "opponent_last3_matchup_rank": 19
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -4729,9 +4819,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 27.854545454545452,
-    "opponent_matchup_rank": 27,
+    "opponent_matchup_rank": 25,
     "opponent_last3_ppr_allowed_per_game": 29.1,
-    "opponent_last3_matchup_rank": 19
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -4746,9 +4836,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 33.989999999999995,
-    "opponent_matchup_rank": 9,
-    "opponent_last3_ppr_allowed_per_game": 60.5,
+    "opponent_ppr_allowed_per_game": 34.59090909090909,
+    "opponent_matchup_rank": 5,
+    "opponent_last3_ppr_allowed_per_game": 53.86666666666667,
     "opponent_last3_matchup_rank": 2
   },
   {
@@ -4764,10 +4854,28 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 16.084,
+    "opponent_ppr_allowed_per_game": 15.932727272727272,
     "opponent_matchup_rank": 21,
-    "opponent_last3_ppr_allowed_per_game": 15.620000000000001,
-    "opponent_last3_matchup_rank": 20
+    "opponent_last3_ppr_allowed_per_game": 15.22,
+    "opponent_last3_matchup_rank": 18
+  },
+  {
+    "season": 2026,
+    "through_week": 12,
+    "upcoming_week": 13,
+    "player_id": "00-0041129",
+    "player_name": "J.Miller",
+    "position": "RB",
+    "team": "ATL",
+    "opponent": "DET",
+    "home_away": "HOME",
+    "game_date": "2026-12-06",
+    "bye": false,
+    "matchup_available": true,
+    "opponent_ppr_allowed_per_game": 21.818181818181817,
+    "opponent_matchup_rank": 17,
+    "opponent_last3_ppr_allowed_per_game": 32.666666666666664,
+    "opponent_last3_matchup_rank": 4
   },
   {
     "season": 2026,
@@ -4800,10 +4908,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 16.25,
-    "opponent_matchup_rank": 20,
-    "opponent_last3_ppr_allowed_per_game": 21.490000000000002,
-    "opponent_last3_matchup_rank": 6
+    "opponent_ppr_allowed_per_game": 16.14,
+    "opponent_matchup_rank": 19,
+    "opponent_last3_ppr_allowed_per_game": 19.34,
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -4818,9 +4926,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.080000000000002,
-    "opponent_matchup_rank": 16,
-    "opponent_last3_ppr_allowed_per_game": 50.6,
+    "opponent_ppr_allowed_per_game": 22.509090909090908,
+    "opponent_matchup_rank": 15,
+    "opponent_last3_ppr_allowed_per_game": 38.7,
     "opponent_last3_matchup_rank": 1
   },
   {
@@ -4836,10 +4944,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 10.8,
+    "opponent_ppr_allowed_per_game": 11.181818181818182,
     "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 9.899999999999999,
-    "opponent_last3_matchup_rank": 16
+    "opponent_last3_ppr_allowed_per_game": 12.45,
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -4854,10 +4962,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 35.43,
-    "opponent_matchup_rank": 5,
-    "opponent_last3_ppr_allowed_per_game": 52.2,
-    "opponent_last3_matchup_rank": 4
+    "opponent_ppr_allowed_per_game": 34.43636363636364,
+    "opponent_matchup_rank": 6,
+    "opponent_last3_ppr_allowed_per_game": 38.35,
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -4872,10 +4980,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 18.956,
-    "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 35.42,
-    "opponent_last3_matchup_rank": 1
+    "opponent_ppr_allowed_per_game": 18.072727272727274,
+    "opponent_matchup_rank": 8,
+    "opponent_last3_ppr_allowed_per_game": 22.330000000000002,
+    "opponent_last3_matchup_rank": 3
   },
   {
     "season": 2026,
@@ -4891,9 +4999,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 27.854545454545452,
-    "opponent_matchup_rank": 27,
+    "opponent_matchup_rank": 25,
     "opponent_last3_ppr_allowed_per_game": 29.1,
-    "opponent_last3_matchup_rank": 19
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -4908,10 +5016,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 19.84,
-    "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 14.100000000000001,
-    "opponent_last3_matchup_rank": 30
+    "opponent_ppr_allowed_per_game": 19.827272727272728,
+    "opponent_matchup_rank": 26,
+    "opponent_last3_ppr_allowed_per_game": 16.900000000000002,
+    "opponent_last3_matchup_rank": 28
   },
   {
     "season": 2026,
@@ -4929,7 +5037,7 @@
     "opponent_ppr_allowed_per_game": 32.31,
     "opponent_matchup_rank": 15,
     "opponent_last3_ppr_allowed_per_game": 34.949999999999996,
-    "opponent_last3_matchup_rank": 12
+    "opponent_last3_matchup_rank": 8
   },
   {
     "season": 2026,
@@ -4944,10 +5052,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 19.84,
-    "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 14.100000000000001,
-    "opponent_last3_matchup_rank": 30
+    "opponent_ppr_allowed_per_game": 19.827272727272728,
+    "opponent_matchup_rank": 26,
+    "opponent_last3_ppr_allowed_per_game": 16.900000000000002,
+    "opponent_last3_matchup_rank": 28
   },
   {
     "season": 2026,
@@ -4965,7 +5073,7 @@
     "opponent_ppr_allowed_per_game": 21.663636363636364,
     "opponent_matchup_rank": 18,
     "opponent_last3_ppr_allowed_per_game": 25.599999999999998,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -4983,7 +5091,7 @@
     "opponent_ppr_allowed_per_game": 39.96666666666666,
     "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 55.4,
-    "opponent_last3_matchup_rank": 3
+    "opponent_last3_matchup_rank": 1
   },
   {
     "season": 2026,
@@ -4998,10 +5106,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 16.25,
-    "opponent_matchup_rank": 20,
-    "opponent_last3_ppr_allowed_per_game": 21.490000000000002,
-    "opponent_last3_matchup_rank": 6
+    "opponent_ppr_allowed_per_game": 16.14,
+    "opponent_matchup_rank": 19,
+    "opponent_last3_ppr_allowed_per_game": 19.34,
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -5016,9 +5124,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.966,
-    "opponent_matchup_rank": 4,
-    "opponent_last3_ppr_allowed_per_game": 31.34,
+    "opponent_ppr_allowed_per_game": 20.55272727272727,
+    "opponent_matchup_rank": 3,
+    "opponent_last3_ppr_allowed_per_game": 26.366666666666664,
     "opponent_last3_matchup_rank": 2
   },
   {
@@ -5034,10 +5142,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 28.43,
-    "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 16.5,
-    "opponent_last3_matchup_rank": 31
+    "opponent_ppr_allowed_per_game": 27.572727272727274,
+    "opponent_matchup_rank": 26,
+    "opponent_last3_ppr_allowed_per_game": 17.333333333333332,
+    "opponent_last3_matchup_rank": 32
   },
   {
     "season": 2026,
@@ -5070,10 +5178,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.536363636363635,
-    "opponent_matchup_rank": 13,
-    "opponent_last3_ppr_allowed_per_game": 30.0,
-    "opponent_last3_matchup_rank": 7
+    "opponent_ppr_allowed_per_game": 22.675,
+    "opponent_matchup_rank": 14,
+    "opponent_last3_ppr_allowed_per_game": 28.066666666666666,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -5088,10 +5196,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 26.7,
+    "opponent_ppr_allowed_per_game": 26.827272727272728,
     "opponent_matchup_rank": 29,
-    "opponent_last3_ppr_allowed_per_game": 31.150000000000002,
-    "opponent_last3_matchup_rank": 17
+    "opponent_last3_ppr_allowed_per_game": 30.133333333333336,
+    "opponent_last3_matchup_rank": 19
   },
   {
     "season": 2026,
@@ -5106,10 +5214,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.03,
+    "opponent_ppr_allowed_per_game": 21.30909090909091,
     "opponent_matchup_rank": 19,
-    "opponent_last3_ppr_allowed_per_game": 17.45,
-    "opponent_last3_matchup_rank": 24
+    "opponent_last3_ppr_allowed_per_game": 19.666666666666668,
+    "opponent_last3_matchup_rank": 22
   },
   {
     "season": 2026,
@@ -5142,10 +5250,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 44.769999999999996,
+    "opponent_ppr_allowed_per_game": 43.11818181818182,
     "opponent_matchup_rank": 1,
-    "opponent_last3_ppr_allowed_per_game": 61.2,
-    "opponent_last3_matchup_rank": 1
+    "opponent_last3_ppr_allowed_per_game": 49.666666666666664,
+    "opponent_last3_matchup_rank": 3
   },
   {
     "season": 2026,
@@ -5161,9 +5269,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 29.836363636363636,
-    "opponent_matchup_rank": 24,
+    "opponent_matchup_rank": 23,
     "opponent_last3_ppr_allowed_per_game": 32.266666666666666,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 13
   },
   {
     "season": 2026,
@@ -5199,7 +5307,7 @@
     "opponent_ppr_allowed_per_game": 20.79090909090909,
     "opponent_matchup_rank": 21,
     "opponent_last3_ppr_allowed_per_game": 24.499999999999996,
-    "opponent_last3_matchup_rank": 18
+    "opponent_last3_matchup_rank": 13
   },
   {
     "season": 2026,
@@ -5214,10 +5322,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.25,
-    "opponent_matchup_rank": 15,
-    "opponent_last3_ppr_allowed_per_game": 24.8,
-    "opponent_last3_matchup_rank": 17
+    "opponent_ppr_allowed_per_game": 23.263636363636365,
+    "opponent_matchup_rank": 12,
+    "opponent_last3_ppr_allowed_per_game": 27.666666666666668,
+    "opponent_last3_matchup_rank": 10
   },
   {
     "season": 2026,
@@ -5250,10 +5358,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 30.21,
-    "opponent_matchup_rank": 23,
-    "opponent_last3_ppr_allowed_per_game": 27.8,
-    "opponent_last3_matchup_rank": 22
+    "opponent_ppr_allowed_per_game": 30.972727272727273,
+    "opponent_matchup_rank": 19,
+    "opponent_last3_ppr_allowed_per_game": 31.400000000000002,
+    "opponent_last3_matchup_rank": 15
   },
   {
     "season": 2026,
@@ -5271,7 +5379,7 @@
     "opponent_ppr_allowed_per_game": 32.31,
     "opponent_matchup_rank": 15,
     "opponent_last3_ppr_allowed_per_game": 34.949999999999996,
-    "opponent_last3_matchup_rank": 12
+    "opponent_last3_matchup_rank": 8
   },
   {
     "season": 2026,
@@ -5286,10 +5394,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 27.77,
+    "opponent_ppr_allowed_per_game": 26.91818181818182,
     "opponent_matchup_rank": 28,
-    "opponent_last3_ppr_allowed_per_game": 37.699999999999996,
-    "opponent_last3_matchup_rank": 9
+    "opponent_last3_ppr_allowed_per_game": 31.266666666666666,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -5304,10 +5412,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 14.772,
-    "opponent_matchup_rank": 23,
-    "opponent_last3_ppr_allowed_per_game": 20.44,
-    "opponent_last3_matchup_rank": 9
+    "opponent_ppr_allowed_per_game": 14.516363636363637,
+    "opponent_matchup_rank": 24,
+    "opponent_last3_ppr_allowed_per_game": 16.200000000000003,
+    "opponent_last3_matchup_rank": 15
   },
   {
     "season": 2026,
@@ -5340,10 +5448,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.16909090909091,
-    "opponent_matchup_rank": 2,
-    "opponent_last3_ppr_allowed_per_game": 22.26,
-    "opponent_last3_matchup_rank": 5
+    "opponent_ppr_allowed_per_game": 19.971666666666668,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 17.106666666666666,
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -5358,10 +5466,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 12.959999999999999,
+    "opponent_ppr_allowed_per_game": 12.881818181818181,
     "opponent_matchup_rank": 15,
-    "opponent_last3_ppr_allowed_per_game": 14.5,
-    "opponent_last3_matchup_rank": 6
+    "opponent_last3_ppr_allowed_per_game": 13.700000000000001,
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -5376,10 +5484,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 27.77,
+    "opponent_ppr_allowed_per_game": 26.91818181818182,
     "opponent_matchup_rank": 28,
-    "opponent_last3_ppr_allowed_per_game": 37.699999999999996,
-    "opponent_last3_matchup_rank": 9
+    "opponent_last3_ppr_allowed_per_game": 31.266666666666666,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -5394,10 +5502,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 17.38181818181818,
-    "opponent_matchup_rank": 3,
-    "opponent_last3_ppr_allowed_per_game": 26.599999999999998,
-    "opponent_last3_matchup_rank": 1
+    "opponent_ppr_allowed_per_game": 16.5,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 20.0,
+    "opponent_last3_matchup_rank": 2
   },
   {
     "season": 2026,
@@ -5412,10 +5520,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 25.009999999999998,
-    "opponent_matchup_rank": 7,
-    "opponent_last3_ppr_allowed_per_game": 28.9,
-    "opponent_last3_matchup_rank": 9
+    "opponent_ppr_allowed_per_game": 23.70909090909091,
+    "opponent_matchup_rank": 9,
+    "opponent_last3_ppr_allowed_per_game": 22.833333333333332,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -5430,10 +5538,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.75,
+    "opponent_ppr_allowed_per_game": 22.145454545454545,
     "opponent_matchup_rank": 32,
-    "opponent_last3_ppr_allowed_per_game": 9.0,
-    "opponent_last3_matchup_rank": 32
+    "opponent_last3_ppr_allowed_per_game": 17.549999999999997,
+    "opponent_last3_matchup_rank": 31
   },
   {
     "season": 2026,
@@ -5466,10 +5574,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 18.14,
-    "opponent_matchup_rank": 29,
-    "opponent_last3_ppr_allowed_per_game": 14.9,
-    "opponent_last3_matchup_rank": 29
+    "opponent_ppr_allowed_per_game": 19.045454545454547,
+    "opponent_matchup_rank": 28,
+    "opponent_last3_ppr_allowed_per_game": 19.3,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -5484,10 +5592,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 15.91,
+    "opponent_ppr_allowed_per_game": 15.445454545454545,
     "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 14.0,
-    "opponent_last3_matchup_rank": 7
+    "opponent_last3_ppr_allowed_per_game": 12.933333333333335,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -5505,7 +5613,7 @@
     "opponent_ppr_allowed_per_game": 32.31,
     "opponent_matchup_rank": 15,
     "opponent_last3_ppr_allowed_per_game": 34.949999999999996,
-    "opponent_last3_matchup_rank": 12
+    "opponent_last3_matchup_rank": 8
   },
   {
     "season": 2026,
@@ -5520,10 +5628,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.75,
+    "opponent_ppr_allowed_per_game": 22.145454545454545,
     "opponent_matchup_rank": 32,
-    "opponent_last3_ppr_allowed_per_game": 9.0,
-    "opponent_last3_matchup_rank": 32
+    "opponent_last3_ppr_allowed_per_game": 17.549999999999997,
+    "opponent_last3_matchup_rank": 31
   },
   {
     "season": 2026,
@@ -5538,10 +5646,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 18.34,
-    "opponent_matchup_rank": 28,
-    "opponent_last3_ppr_allowed_per_game": 15.05,
-    "opponent_last3_matchup_rank": 28
+    "opponent_ppr_allowed_per_game": 19.836363636363636,
+    "opponent_matchup_rank": 25,
+    "opponent_last3_ppr_allowed_per_game": 21.633333333333336,
+    "opponent_last3_matchup_rank": 20
   },
   {
     "season": 2026,
@@ -5556,10 +5664,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 16.544,
-    "opponent_matchup_rank": 18,
-    "opponent_last3_ppr_allowed_per_game": 11.219999999999999,
-    "opponent_last3_matchup_rank": 27
+    "opponent_ppr_allowed_per_game": 16.78,
+    "opponent_matchup_rank": 15,
+    "opponent_last3_ppr_allowed_per_game": 13.86,
+    "opponent_last3_matchup_rank": 22
   },
   {
     "season": 2026,
@@ -5577,7 +5685,7 @@
     "opponent_ppr_allowed_per_game": 28.2,
     "opponent_matchup_rank": 1,
     "opponent_last3_ppr_allowed_per_game": 30.8,
-    "opponent_last3_matchup_rank": 6
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -5592,10 +5700,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.53,
-    "opponent_matchup_rank": 14,
-    "opponent_last3_ppr_allowed_per_game": 42.1,
-    "opponent_last3_matchup_rank": 7
+    "opponent_ppr_allowed_per_game": 30.663636363636364,
+    "opponent_matchup_rank": 21,
+    "opponent_last3_ppr_allowed_per_game": 32.06666666666667,
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -5631,7 +5739,7 @@
     "opponent_ppr_allowed_per_game": 34.17272727272727,
     "opponent_matchup_rank": 7,
     "opponent_last3_ppr_allowed_per_game": 26.1,
-    "opponent_last3_matchup_rank": 24
+    "opponent_last3_matchup_rank": 22
   },
   {
     "season": 2026,
@@ -5646,10 +5754,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 17.724,
-    "opponent_matchup_rank": 12,
-    "opponent_last3_ppr_allowed_per_game": 20.5,
-    "opponent_last3_matchup_rank": 8
+    "opponent_ppr_allowed_per_game": 16.44909090909091,
+    "opponent_matchup_rank": 18,
+    "opponent_last3_ppr_allowed_per_game": 12.100000000000001,
+    "opponent_last3_matchup_rank": 26
   },
   {
     "season": 2026,
@@ -5665,9 +5773,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 31.127272727272725,
-    "opponent_matchup_rank": 18,
+    "opponent_matchup_rank": 17,
     "opponent_last3_ppr_allowed_per_game": 35.7,
-    "opponent_last3_matchup_rank": 11
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -5718,10 +5826,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 27.919999999999998,
-    "opponent_matchup_rank": 2,
-    "opponent_last3_ppr_allowed_per_game": 27.1,
-    "opponent_last3_matchup_rank": 12
+    "opponent_ppr_allowed_per_game": 26.327272727272728,
+    "opponent_matchup_rank": 3,
+    "opponent_last3_ppr_allowed_per_game": 21.533333333333335,
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -5737,9 +5845,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 18.94727272727273,
-    "opponent_matchup_rank": 7,
+    "opponent_matchup_rank": 6,
     "opponent_last3_ppr_allowed_per_game": 20.759999999999998,
-    "opponent_last3_matchup_rank": 7
+    "opponent_last3_matchup_rank": 5
   },
   {
     "season": 2026,
@@ -5757,7 +5865,7 @@
     "opponent_ppr_allowed_per_game": 12.11,
     "opponent_matchup_rank": 19,
     "opponent_last3_ppr_allowed_per_game": 6.6,
-    "opponent_last3_matchup_rank": 29
+    "opponent_last3_matchup_rank": 30
   },
   {
     "season": 2026,
@@ -5772,10 +5880,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 39.06,
-    "opponent_matchup_rank": 3,
-    "opponent_last3_ppr_allowed_per_game": 44.7,
-    "opponent_last3_matchup_rank": 6
+    "opponent_ppr_allowed_per_game": 37.67272727272727,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 34.25,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -5790,10 +5898,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 23.64,
-    "opponent_matchup_rank": 10,
-    "opponent_last3_ppr_allowed_per_game": 28.1,
-    "opponent_last3_matchup_rank": 10
+    "opponent_ppr_allowed_per_game": 25.6,
+    "opponent_matchup_rank": 6,
+    "opponent_last3_ppr_allowed_per_game": 33.800000000000004,
+    "opponent_last3_matchup_rank": 3
   },
   {
     "season": 2026,
@@ -5808,10 +5916,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 18.956,
-    "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 35.42,
-    "opponent_last3_matchup_rank": 1
+    "opponent_ppr_allowed_per_game": 18.072727272727274,
+    "opponent_matchup_rank": 8,
+    "opponent_last3_ppr_allowed_per_game": 22.330000000000002,
+    "opponent_last3_matchup_rank": 3
   },
   {
     "season": 2026,
@@ -5826,10 +5934,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.7,
-    "opponent_matchup_rank": 23,
-    "opponent_last3_ppr_allowed_per_game": 24.9,
-    "opponent_last3_matchup_rank": 16
+    "opponent_ppr_allowed_per_game": 20.845454545454547,
+    "opponent_matchup_rank": 20,
+    "opponent_last3_ppr_allowed_per_game": 24.03333333333333,
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -5883,7 +5991,7 @@
     "opponent_ppr_allowed_per_game": 12.606,
     "opponent_matchup_rank": 28,
     "opponent_last3_ppr_allowed_per_game": 20.36,
-    "opponent_last3_matchup_rank": 10
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -5901,7 +6009,7 @@
     "opponent_ppr_allowed_per_game": 32.31,
     "opponent_matchup_rank": 15,
     "opponent_last3_ppr_allowed_per_game": 34.949999999999996,
-    "opponent_last3_matchup_rank": 12
+    "opponent_last3_matchup_rank": 8
   },
   {
     "season": 2026,
@@ -5935,9 +6043,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 9.899999999999999,
-    "opponent_matchup_rank": 31,
+    "opponent_matchup_rank": 30,
     "opponent_last3_ppr_allowed_per_game": 11.0,
-    "opponent_last3_matchup_rank": 13
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -5952,10 +6060,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 30.21,
-    "opponent_matchup_rank": 23,
-    "opponent_last3_ppr_allowed_per_game": 27.8,
-    "opponent_last3_matchup_rank": 22
+    "opponent_ppr_allowed_per_game": 30.972727272727273,
+    "opponent_matchup_rank": 19,
+    "opponent_last3_ppr_allowed_per_game": 31.400000000000002,
+    "opponent_last3_matchup_rank": 15
   },
   {
     "season": 2026,
@@ -5970,10 +6078,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.75,
+    "opponent_ppr_allowed_per_game": 22.145454545454545,
     "opponent_matchup_rank": 32,
-    "opponent_last3_ppr_allowed_per_game": 9.0,
-    "opponent_last3_matchup_rank": 32
+    "opponent_last3_ppr_allowed_per_game": 17.549999999999997,
+    "opponent_last3_matchup_rank": 31
   },
   {
     "season": 2026,
@@ -5988,10 +6096,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.094,
-    "opponent_matchup_rank": 17,
-    "opponent_last3_ppr_allowed_per_game": 26.55,
-    "opponent_last3_matchup_rank": 23
+    "opponent_ppr_allowed_per_game": 33.303636363636365,
+    "opponent_matchup_rank": 12,
+    "opponent_last3_ppr_allowed_per_game": 32.833333333333336,
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -6006,10 +6114,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 34.1,
-    "opponent_matchup_rank": 8,
-    "opponent_last3_ppr_allowed_per_game": 24.35,
-    "opponent_last3_matchup_rank": 25
+    "opponent_ppr_allowed_per_game": 33.60909090909091,
+    "opponent_matchup_rank": 10,
+    "opponent_last3_ppr_allowed_per_game": 25.8,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -6024,10 +6132,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 18.34,
-    "opponent_matchup_rank": 28,
-    "opponent_last3_ppr_allowed_per_game": 15.05,
-    "opponent_last3_matchup_rank": 28
+    "opponent_ppr_allowed_per_game": 19.836363636363636,
+    "opponent_matchup_rank": 25,
+    "opponent_last3_ppr_allowed_per_game": 21.633333333333336,
+    "opponent_last3_matchup_rank": 20
   },
   {
     "season": 2026,
@@ -6042,10 +6150,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 27.919999999999998,
-    "opponent_matchup_rank": 2,
-    "opponent_last3_ppr_allowed_per_game": 27.1,
-    "opponent_last3_matchup_rank": 12
+    "opponent_ppr_allowed_per_game": 26.327272727272728,
+    "opponent_matchup_rank": 3,
+    "opponent_last3_ppr_allowed_per_game": 21.533333333333335,
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -6060,10 +6168,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.7,
-    "opponent_matchup_rank": 23,
-    "opponent_last3_ppr_allowed_per_game": 24.9,
-    "opponent_last3_matchup_rank": 16
+    "opponent_ppr_allowed_per_game": 20.845454545454547,
+    "opponent_matchup_rank": 20,
+    "opponent_last3_ppr_allowed_per_game": 24.03333333333333,
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -6078,10 +6186,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.094,
-    "opponent_matchup_rank": 17,
-    "opponent_last3_ppr_allowed_per_game": 26.55,
-    "opponent_last3_matchup_rank": 23
+    "opponent_ppr_allowed_per_game": 33.303636363636365,
+    "opponent_matchup_rank": 12,
+    "opponent_last3_ppr_allowed_per_game": 32.833333333333336,
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -6096,10 +6204,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 35.230000000000004,
-    "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 28.75,
-    "opponent_last3_matchup_rank": 20
+    "opponent_ppr_allowed_per_game": 33.5,
+    "opponent_matchup_rank": 11,
+    "opponent_last3_ppr_allowed_per_game": 24.566666666666666,
+    "opponent_last3_matchup_rank": 26
   },
   {
     "season": 2026,
@@ -6115,9 +6223,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 29.836363636363636,
-    "opponent_matchup_rank": 24,
+    "opponent_matchup_rank": 23,
     "opponent_last3_ppr_allowed_per_game": 32.266666666666666,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 13
   },
   {
     "season": 2026,
@@ -6150,10 +6258,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 31.1,
-    "opponent_matchup_rank": 19,
-    "opponent_last3_ppr_allowed_per_game": 45.3,
-    "opponent_last3_matchup_rank": 5
+    "opponent_ppr_allowed_per_game": 28.7,
+    "opponent_matchup_rank": 24,
+    "opponent_last3_ppr_allowed_per_game": 25.0,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -6171,7 +6279,7 @@
     "opponent_ppr_allowed_per_game": 30.82,
     "opponent_matchup_rank": 20,
     "opponent_last3_ppr_allowed_per_game": 34.0,
-    "opponent_last3_matchup_rank": 14
+    "opponent_last3_matchup_rank": 10
   },
   {
     "season": 2026,
@@ -6195,6 +6303,24 @@
     "season": 2026,
     "through_week": 12,
     "upcoming_week": 13,
+    "player_id": "00-0039577",
+    "player_name": "K.Slovis",
+    "position": "QB",
+    "team": "ARI",
+    "opponent": "PHI",
+    "home_away": "HOME",
+    "game_date": "2026-12-06",
+    "bye": false,
+    "matchup_available": true,
+    "opponent_ppr_allowed_per_game": 18.94727272727273,
+    "opponent_matchup_rank": 6,
+    "opponent_last3_ppr_allowed_per_game": 20.759999999999998,
+    "opponent_last3_matchup_rank": 5
+  },
+  {
+    "season": 2026,
+    "through_week": 12,
+    "upcoming_week": 13,
     "player_id": "00-0030279",
     "player_name": "K.Allen",
     "position": "WR",
@@ -6204,10 +6330,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.53,
-    "opponent_matchup_rank": 14,
-    "opponent_last3_ppr_allowed_per_game": 42.1,
-    "opponent_last3_matchup_rank": 7
+    "opponent_ppr_allowed_per_game": 30.663636363636364,
+    "opponent_matchup_rank": 21,
+    "opponent_last3_ppr_allowed_per_game": 32.06666666666667,
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -6222,10 +6348,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 10.27,
-    "opponent_matchup_rank": 27,
-    "opponent_last3_ppr_allowed_per_game": 5.7,
-    "opponent_last3_matchup_rank": 31
+    "opponent_ppr_allowed_per_game": 9.336363636363636,
+    "opponent_matchup_rank": 32,
+    "opponent_last3_ppr_allowed_per_game": 2.85,
+    "opponent_last3_matchup_rank": 32
   },
   {
     "season": 2026,
@@ -6241,7 +6367,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 26.70909090909091,
-    "opponent_matchup_rank": 3,
+    "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 31.7,
     "opponent_last3_matchup_rank": 5
   },
@@ -6259,9 +6385,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 38.36363636363637,
-    "opponent_matchup_rank": 4,
+    "opponent_matchup_rank": 3,
     "opponent_last3_ppr_allowed_per_game": 41.35,
-    "opponent_last3_matchup_rank": 8
+    "opponent_last3_matchup_rank": 5
   },
   {
     "season": 2026,
@@ -6312,10 +6438,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 23.64,
-    "opponent_matchup_rank": 10,
-    "opponent_last3_ppr_allowed_per_game": 28.1,
-    "opponent_last3_matchup_rank": 10
+    "opponent_ppr_allowed_per_game": 25.6,
+    "opponent_matchup_rank": 6,
+    "opponent_last3_ppr_allowed_per_game": 33.800000000000004,
+    "opponent_last3_matchup_rank": 3
   },
   {
     "season": 2026,
@@ -6330,10 +6456,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 10.042,
+    "opponent_ppr_allowed_per_game": 9.738181818181818,
     "opponent_matchup_rank": 32,
-    "opponent_last3_ppr_allowed_per_game": 16.61,
-    "opponent_last3_matchup_rank": 16
+    "opponent_last3_ppr_allowed_per_game": 13.306666666666667,
+    "opponent_last3_matchup_rank": 25
   },
   {
     "season": 2026,
@@ -6349,7 +6475,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 9.945454545454545,
-    "opponent_matchup_rank": 30,
+    "opponent_matchup_rank": 29,
     "opponent_last3_ppr_allowed_per_game": 8.35,
     "opponent_last3_matchup_rank": 22
   },
@@ -6384,10 +6510,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 39.06,
-    "opponent_matchup_rank": 3,
-    "opponent_last3_ppr_allowed_per_game": 44.7,
-    "opponent_last3_matchup_rank": 6
+    "opponent_ppr_allowed_per_game": 37.67272727272727,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 34.25,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -6405,7 +6531,7 @@
     "opponent_ppr_allowed_per_game": 34.17272727272727,
     "opponent_matchup_rank": 7,
     "opponent_last3_ppr_allowed_per_game": 26.1,
-    "opponent_last3_matchup_rank": 24
+    "opponent_last3_matchup_rank": 22
   },
   {
     "season": 2026,
@@ -6421,9 +6547,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 27.854545454545452,
-    "opponent_matchup_rank": 27,
+    "opponent_matchup_rank": 25,
     "opponent_last3_ppr_allowed_per_game": 29.1,
-    "opponent_last3_matchup_rank": 19
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -6438,10 +6564,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.53,
-    "opponent_matchup_rank": 14,
-    "opponent_last3_ppr_allowed_per_game": 42.1,
-    "opponent_last3_matchup_rank": 7
+    "opponent_ppr_allowed_per_game": 30.663636363636364,
+    "opponent_matchup_rank": 21,
+    "opponent_last3_ppr_allowed_per_game": 32.06666666666667,
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -6474,10 +6600,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 39.06,
-    "opponent_matchup_rank": 3,
-    "opponent_last3_ppr_allowed_per_game": 44.7,
-    "opponent_last3_matchup_rank": 6
+    "opponent_ppr_allowed_per_game": 37.67272727272727,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 34.25,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -6513,7 +6639,7 @@
     "opponent_ppr_allowed_per_game": 15.728,
     "opponent_matchup_rank": 22,
     "opponent_last3_ppr_allowed_per_game": 11.86,
-    "opponent_last3_matchup_rank": 26
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -6528,9 +6654,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 11.129999999999999,
-    "opponent_matchup_rank": 24,
-    "opponent_last3_ppr_allowed_per_game": 16.7,
+    "opponent_ppr_allowed_per_game": 11.818181818181818,
+    "opponent_matchup_rank": 21,
+    "opponent_last3_ppr_allowed_per_game": 17.366666666666667,
     "opponent_last3_matchup_rank": 4
   },
   {
@@ -6546,10 +6672,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 26.7,
+    "opponent_ppr_allowed_per_game": 26.827272727272728,
     "opponent_matchup_rank": 29,
-    "opponent_last3_ppr_allowed_per_game": 31.150000000000002,
-    "opponent_last3_matchup_rank": 17
+    "opponent_last3_ppr_allowed_per_game": 30.133333333333336,
+    "opponent_last3_matchup_rank": 19
   },
   {
     "season": 2026,
@@ -6582,10 +6708,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 17.724,
-    "opponent_matchup_rank": 12,
-    "opponent_last3_ppr_allowed_per_game": 20.5,
-    "opponent_last3_matchup_rank": 8
+    "opponent_ppr_allowed_per_game": 16.44909090909091,
+    "opponent_matchup_rank": 18,
+    "opponent_last3_ppr_allowed_per_game": 12.100000000000001,
+    "opponent_last3_matchup_rank": 26
   },
   {
     "season": 2026,
@@ -6601,9 +6727,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 16.765454545454546,
-    "opponent_matchup_rank": 17,
+    "opponent_matchup_rank": 16,
     "opponent_last3_ppr_allowed_per_game": 16.28,
-    "opponent_last3_matchup_rank": 18
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -6618,10 +6744,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 17.688,
+    "opponent_ppr_allowed_per_game": 17.39818181818182,
     "opponent_matchup_rank": 30,
-    "opponent_last3_ppr_allowed_per_game": 17.75,
-    "opponent_last3_matchup_rank": 23
+    "opponent_last3_ppr_allowed_per_game": 16.666666666666668,
+    "opponent_last3_matchup_rank": 29
   },
   {
     "season": 2026,
@@ -6639,7 +6765,7 @@
     "opponent_ppr_allowed_per_game": 20.054545454545455,
     "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 6.733333333333333,
-    "opponent_last3_matchup_rank": 27
+    "opponent_last3_matchup_rank": 28
   },
   {
     "season": 2026,
@@ -6672,10 +6798,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.36,
+    "opponent_ppr_allowed_per_game": 20.20909090909091,
     "opponent_matchup_rank": 1,
-    "opponent_last3_ppr_allowed_per_game": 25.7,
-    "opponent_last3_matchup_rank": 2
+    "opponent_last3_ppr_allowed_per_game": 23.366666666666664,
+    "opponent_last3_matchup_rank": 1
   },
   {
     "season": 2026,
@@ -6693,7 +6819,7 @@
     "opponent_ppr_allowed_per_game": 15.728,
     "opponent_matchup_rank": 22,
     "opponent_last3_ppr_allowed_per_game": 11.86,
-    "opponent_last3_matchup_rank": 26
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -6709,9 +6835,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 18.78181818181818,
-    "opponent_matchup_rank": 27,
+    "opponent_matchup_rank": 29,
     "opponent_last3_ppr_allowed_per_game": 17.166666666666668,
-    "opponent_last3_matchup_rank": 25
+    "opponent_last3_matchup_rank": 26
   },
   {
     "season": 2026,
@@ -6747,7 +6873,7 @@
     "opponent_ppr_allowed_per_game": 30.82,
     "opponent_matchup_rank": 20,
     "opponent_last3_ppr_allowed_per_game": 34.0,
-    "opponent_last3_matchup_rank": 14
+    "opponent_last3_matchup_rank": 10
   },
   {
     "season": 2026,
@@ -6781,9 +6907,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 22.5,
-    "opponent_matchup_rank": 14,
+    "opponent_matchup_rank": 16,
     "opponent_last3_ppr_allowed_per_game": 17.133333333333336,
-    "opponent_last3_matchup_rank": 26
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -6817,9 +6943,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 22.90909090909091,
-    "opponent_matchup_rank": 12,
+    "opponent_matchup_rank": 13,
     "opponent_last3_ppr_allowed_per_game": 35.1,
-    "opponent_last3_matchup_rank": 3
+    "opponent_last3_matchup_rank": 2
   },
   {
     "season": 2026,
@@ -6834,10 +6960,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.03,
+    "opponent_ppr_allowed_per_game": 21.30909090909091,
     "opponent_matchup_rank": 19,
-    "opponent_last3_ppr_allowed_per_game": 17.45,
-    "opponent_last3_matchup_rank": 24
+    "opponent_last3_ppr_allowed_per_game": 19.666666666666668,
+    "opponent_last3_matchup_rank": 22
   },
   {
     "season": 2026,
@@ -6853,9 +6979,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 29.836363636363636,
-    "opponent_matchup_rank": 24,
+    "opponent_matchup_rank": 23,
     "opponent_last3_ppr_allowed_per_game": 32.266666666666666,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 13
   },
   {
     "season": 2026,
@@ -6870,10 +6996,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 26.7,
+    "opponent_ppr_allowed_per_game": 26.827272727272728,
     "opponent_matchup_rank": 29,
-    "opponent_last3_ppr_allowed_per_game": 31.150000000000002,
-    "opponent_last3_matchup_rank": 17
+    "opponent_last3_ppr_allowed_per_game": 30.133333333333336,
+    "opponent_last3_matchup_rank": 19
   },
   {
     "season": 2026,
@@ -6888,10 +7014,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 12.15,
+    "opponent_ppr_allowed_per_game": 12.163636363636364,
     "opponent_matchup_rank": 18,
-    "opponent_last3_ppr_allowed_per_game": 12.6,
-    "opponent_last3_matchup_rank": 9
+    "opponent_last3_ppr_allowed_per_game": 12.5,
+    "opponent_last3_matchup_rank": 11
   },
   {
     "season": 2026,
@@ -6906,10 +7032,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 44.769999999999996,
+    "opponent_ppr_allowed_per_game": 43.11818181818182,
     "opponent_matchup_rank": 1,
-    "opponent_last3_ppr_allowed_per_game": 61.2,
-    "opponent_last3_matchup_rank": 1
+    "opponent_last3_ppr_allowed_per_game": 49.666666666666664,
+    "opponent_last3_matchup_rank": 3
   },
   {
     "season": 2026,
@@ -6924,10 +7050,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 10.8,
+    "opponent_ppr_allowed_per_game": 11.181818181818182,
     "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 9.899999999999999,
-    "opponent_last3_matchup_rank": 16
+    "opponent_last3_ppr_allowed_per_game": 12.45,
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -6942,10 +7068,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.094,
-    "opponent_matchup_rank": 17,
-    "opponent_last3_ppr_allowed_per_game": 26.55,
-    "opponent_last3_matchup_rank": 23
+    "opponent_ppr_allowed_per_game": 33.303636363636365,
+    "opponent_matchup_rank": 12,
+    "opponent_last3_ppr_allowed_per_game": 32.833333333333336,
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -6960,10 +7086,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 18.366,
-    "opponent_matchup_rank": 10,
-    "opponent_last3_ppr_allowed_per_game": 16.75,
-    "opponent_last3_matchup_rank": 15
+    "opponent_ppr_allowed_per_game": 18.279999999999998,
+    "opponent_matchup_rank": 7,
+    "opponent_last3_ppr_allowed_per_game": 16.973333333333333,
+    "opponent_last3_matchup_rank": 13
   },
   {
     "season": 2026,
@@ -6996,10 +7122,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.690909090909095,
-    "opponent_matchup_rank": 12,
-    "opponent_last3_ppr_allowed_per_game": 34.75,
-    "opponent_last3_matchup_rank": 13
+    "opponent_ppr_allowed_per_game": 31.933333333333334,
+    "opponent_matchup_rank": 16,
+    "opponent_last3_ppr_allowed_per_game": 31.03333333333333,
+    "opponent_last3_matchup_rank": 18
   },
   {
     "season": 2026,
@@ -7014,10 +7140,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 30.21,
-    "opponent_matchup_rank": 23,
-    "opponent_last3_ppr_allowed_per_game": 27.8,
-    "opponent_last3_matchup_rank": 22
+    "opponent_ppr_allowed_per_game": 30.972727272727273,
+    "opponent_matchup_rank": 19,
+    "opponent_last3_ppr_allowed_per_game": 31.400000000000002,
+    "opponent_last3_matchup_rank": 15
   },
   {
     "season": 2026,
@@ -7032,9 +7158,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 33.989999999999995,
-    "opponent_matchup_rank": 9,
-    "opponent_last3_ppr_allowed_per_game": 60.5,
+    "opponent_ppr_allowed_per_game": 34.59090909090909,
+    "opponent_matchup_rank": 5,
+    "opponent_last3_ppr_allowed_per_game": 53.86666666666667,
     "opponent_last3_matchup_rank": 2
   },
   {
@@ -7086,9 +7212,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 33.989999999999995,
-    "opponent_matchup_rank": 9,
-    "opponent_last3_ppr_allowed_per_game": 60.5,
+    "opponent_ppr_allowed_per_game": 34.59090909090909,
+    "opponent_matchup_rank": 5,
+    "opponent_last3_ppr_allowed_per_game": 53.86666666666667,
     "opponent_last3_matchup_rank": 2
   },
   {
@@ -7105,9 +7231,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 27.854545454545452,
-    "opponent_matchup_rank": 27,
+    "opponent_matchup_rank": 25,
     "opponent_last3_ppr_allowed_per_game": 29.1,
-    "opponent_last3_matchup_rank": 19
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -7123,9 +7249,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 16.765454545454546,
-    "opponent_matchup_rank": 17,
+    "opponent_matchup_rank": 16,
     "opponent_last3_ppr_allowed_per_game": 16.28,
-    "opponent_last3_matchup_rank": 18
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -7140,10 +7266,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 27.919999999999998,
-    "opponent_matchup_rank": 2,
-    "opponent_last3_ppr_allowed_per_game": 27.1,
-    "opponent_last3_matchup_rank": 12
+    "opponent_ppr_allowed_per_game": 26.327272727272728,
+    "opponent_matchup_rank": 3,
+    "opponent_last3_ppr_allowed_per_game": 21.533333333333335,
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -7158,9 +7284,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.966,
-    "opponent_matchup_rank": 4,
-    "opponent_last3_ppr_allowed_per_game": 31.34,
+    "opponent_ppr_allowed_per_game": 20.55272727272727,
+    "opponent_matchup_rank": 3,
+    "opponent_last3_ppr_allowed_per_game": 26.366666666666664,
     "opponent_last3_matchup_rank": 2
   },
   {
@@ -7194,10 +7320,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 15.91,
+    "opponent_ppr_allowed_per_game": 15.445454545454545,
     "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 14.0,
-    "opponent_last3_matchup_rank": 7
+    "opponent_last3_ppr_allowed_per_game": 12.933333333333335,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -7213,7 +7339,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 11.418181818181818,
-    "opponent_matchup_rank": 22,
+    "opponent_matchup_rank": 23,
     "opponent_last3_ppr_allowed_per_game": 7.966666666666666,
     "opponent_last3_matchup_rank": 24
   },
@@ -7233,7 +7359,7 @@
     "opponent_ppr_allowed_per_game": 30.82,
     "opponent_matchup_rank": 20,
     "opponent_last3_ppr_allowed_per_game": 34.0,
-    "opponent_last3_matchup_rank": 14
+    "opponent_last3_matchup_rank": 10
   },
   {
     "season": 2026,
@@ -7248,10 +7374,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.690909090909095,
-    "opponent_matchup_rank": 12,
-    "opponent_last3_ppr_allowed_per_game": 34.75,
-    "opponent_last3_matchup_rank": 13
+    "opponent_ppr_allowed_per_game": 31.933333333333334,
+    "opponent_matchup_rank": 16,
+    "opponent_last3_ppr_allowed_per_game": 31.03333333333333,
+    "opponent_last3_matchup_rank": 18
   },
   {
     "season": 2026,
@@ -7267,9 +7393,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 29.836363636363636,
-    "opponent_matchup_rank": 24,
+    "opponent_matchup_rank": 23,
     "opponent_last3_ppr_allowed_per_game": 32.266666666666666,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 13
   },
   {
     "season": 2026,
@@ -7284,10 +7410,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 26.7,
+    "opponent_ppr_allowed_per_game": 26.827272727272728,
     "opponent_matchup_rank": 29,
-    "opponent_last3_ppr_allowed_per_game": 31.150000000000002,
-    "opponent_last3_matchup_rank": 17
+    "opponent_last3_ppr_allowed_per_game": 30.133333333333336,
+    "opponent_last3_matchup_rank": 19
   },
   {
     "season": 2026,
@@ -7302,10 +7428,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 16.778,
-    "opponent_matchup_rank": 16,
-    "opponent_last3_ppr_allowed_per_game": 12.819999999999999,
-    "opponent_last3_matchup_rank": 25
+    "opponent_ppr_allowed_per_game": 16.565454545454546,
+    "opponent_matchup_rank": 17,
+    "opponent_last3_ppr_allowed_per_game": 13.36,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -7338,10 +7464,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 28.43,
-    "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 16.5,
-    "opponent_last3_matchup_rank": 31
+    "opponent_ppr_allowed_per_game": 27.572727272727274,
+    "opponent_matchup_rank": 26,
+    "opponent_last3_ppr_allowed_per_game": 17.333333333333332,
+    "opponent_last3_matchup_rank": 32
   },
   {
     "season": 2026,
@@ -7377,7 +7503,7 @@
     "opponent_ppr_allowed_per_game": 11.403636363636364,
     "opponent_matchup_rank": 30,
     "opponent_last3_ppr_allowed_per_game": 8.86,
-    "opponent_last3_matchup_rank": 29
+    "opponent_last3_matchup_rank": 30
   },
   {
     "season": 2026,
@@ -7395,7 +7521,7 @@
     "opponent_ppr_allowed_per_game": 28.2,
     "opponent_matchup_rank": 1,
     "opponent_last3_ppr_allowed_per_game": 30.8,
-    "opponent_last3_matchup_rank": 6
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -7413,7 +7539,7 @@
     "opponent_ppr_allowed_per_game": 15.728,
     "opponent_matchup_rank": 22,
     "opponent_last3_ppr_allowed_per_game": 11.86,
-    "opponent_last3_matchup_rank": 26
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -7428,10 +7554,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 34.1,
-    "opponent_matchup_rank": 8,
-    "opponent_last3_ppr_allowed_per_game": 24.35,
-    "opponent_last3_matchup_rank": 25
+    "opponent_ppr_allowed_per_game": 33.60909090909091,
+    "opponent_matchup_rank": 10,
+    "opponent_last3_ppr_allowed_per_game": 25.8,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -7446,10 +7572,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.7,
-    "opponent_matchup_rank": 23,
-    "opponent_last3_ppr_allowed_per_game": 24.9,
-    "opponent_last3_matchup_rank": 16
+    "opponent_ppr_allowed_per_game": 20.845454545454547,
+    "opponent_matchup_rank": 20,
+    "opponent_last3_ppr_allowed_per_game": 24.03333333333333,
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -7483,9 +7609,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 21.092727272727274,
-    "opponent_matchup_rank": 3,
+    "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 18.18,
-    "opponent_last3_matchup_rank": 13
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -7500,10 +7626,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 34.1,
-    "opponent_matchup_rank": 8,
-    "opponent_last3_ppr_allowed_per_game": 24.35,
-    "opponent_last3_matchup_rank": 25
+    "opponent_ppr_allowed_per_game": 33.60909090909091,
+    "opponent_matchup_rank": 10,
+    "opponent_last3_ppr_allowed_per_game": 25.8,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -7519,9 +7645,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 38.36363636363637,
-    "opponent_matchup_rank": 4,
+    "opponent_matchup_rank": 3,
     "opponent_last3_ppr_allowed_per_game": 41.35,
-    "opponent_last3_matchup_rank": 8
+    "opponent_last3_matchup_rank": 5
   },
   {
     "season": 2026,
@@ -7536,10 +7662,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.53,
-    "opponent_matchup_rank": 14,
-    "opponent_last3_ppr_allowed_per_game": 42.1,
-    "opponent_last3_matchup_rank": 7
+    "opponent_ppr_allowed_per_game": 30.663636363636364,
+    "opponent_matchup_rank": 21,
+    "opponent_last3_ppr_allowed_per_game": 32.06666666666667,
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -7554,10 +7680,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 14.12,
-    "opponent_matchup_rank": 11,
-    "opponent_last3_ppr_allowed_per_game": 8.1,
-    "opponent_last3_matchup_rank": 23
+    "opponent_ppr_allowed_per_game": 14.5,
+    "opponent_matchup_rank": 10,
+    "opponent_last3_ppr_allowed_per_game": 13.2,
+    "opponent_last3_matchup_rank": 8
   },
   {
     "season": 2026,
@@ -7590,10 +7716,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 9.68,
-    "opponent_matchup_rank": 32,
-    "opponent_last3_ppr_allowed_per_game": 11.249999999999998,
-    "opponent_last3_matchup_rank": 12
+    "opponent_ppr_allowed_per_game": 9.618181818181817,
+    "opponent_matchup_rank": 31,
+    "opponent_last3_ppr_allowed_per_game": 10.499999999999998,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -7608,10 +7734,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 31.1,
-    "opponent_matchup_rank": 19,
-    "opponent_last3_ppr_allowed_per_game": 45.3,
-    "opponent_last3_matchup_rank": 5
+    "opponent_ppr_allowed_per_game": 28.7,
+    "opponent_matchup_rank": 24,
+    "opponent_last3_ppr_allowed_per_game": 25.0,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -7647,7 +7773,7 @@
     "opponent_ppr_allowed_per_game": 39.96666666666666,
     "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 55.4,
-    "opponent_last3_matchup_rank": 3
+    "opponent_last3_matchup_rank": 1
   },
   {
     "season": 2026,
@@ -7665,7 +7791,7 @@
     "opponent_ppr_allowed_per_game": 32.31,
     "opponent_matchup_rank": 15,
     "opponent_last3_ppr_allowed_per_game": 34.949999999999996,
-    "opponent_last3_matchup_rank": 12
+    "opponent_last3_matchup_rank": 8
   },
   {
     "season": 2026,
@@ -7680,10 +7806,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 19.830000000000002,
-    "opponent_matchup_rank": 26,
-    "opponent_last3_ppr_allowed_per_game": 15.1,
-    "opponent_last3_matchup_rank": 27
+    "opponent_ppr_allowed_per_game": 19.336363636363636,
+    "opponent_matchup_rank": 27,
+    "opponent_last3_ppr_allowed_per_game": 14.866666666666667,
+    "opponent_last3_matchup_rank": 30
   },
   {
     "season": 2026,
@@ -7698,10 +7824,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 15.45,
-    "opponent_matchup_rank": 7,
-    "opponent_last3_ppr_allowed_per_game": 6.5,
-    "opponent_last3_matchup_rank": 30
+    "opponent_ppr_allowed_per_game": 15.036363636363637,
+    "opponent_matchup_rank": 8,
+    "opponent_last3_ppr_allowed_per_game": 7.966666666666666,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -7717,9 +7843,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 11.30909090909091,
-    "opponent_matchup_rank": 23,
+    "opponent_matchup_rank": 24,
     "opponent_last3_ppr_allowed_per_game": 10.9,
-    "opponent_last3_matchup_rank": 14
+    "opponent_last3_matchup_rank": 15
   },
   {
     "season": 2026,
@@ -7752,10 +7878,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.7,
-    "opponent_matchup_rank": 23,
-    "opponent_last3_ppr_allowed_per_game": 24.9,
-    "opponent_last3_matchup_rank": 16
+    "opponent_ppr_allowed_per_game": 20.845454545454547,
+    "opponent_matchup_rank": 20,
+    "opponent_last3_ppr_allowed_per_game": 24.03333333333333,
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -7773,7 +7899,7 @@
     "opponent_ppr_allowed_per_game": 17.318181818181817,
     "opponent_matchup_rank": 13,
     "opponent_last3_ppr_allowed_per_game": 15.05,
-    "opponent_last3_matchup_rank": 21
+    "opponent_last3_matchup_rank": 19
   },
   {
     "season": 2026,
@@ -7791,7 +7917,7 @@
     "opponent_ppr_allowed_per_game": 20.054545454545455,
     "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 6.733333333333333,
-    "opponent_last3_matchup_rank": 27
+    "opponent_last3_matchup_rank": 28
   },
   {
     "season": 2026,
@@ -7825,9 +7951,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 29.836363636363636,
-    "opponent_matchup_rank": 24,
+    "opponent_matchup_rank": 23,
     "opponent_last3_ppr_allowed_per_game": 32.266666666666666,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 13
   },
   {
     "season": 2026,
@@ -7843,9 +7969,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 29.836363636363636,
-    "opponent_matchup_rank": 24,
+    "opponent_matchup_rank": 23,
     "opponent_last3_ppr_allowed_per_game": 32.266666666666666,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 13
   },
   {
     "season": 2026,
@@ -7861,9 +7987,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 9.899999999999999,
-    "opponent_matchup_rank": 31,
+    "opponent_matchup_rank": 30,
     "opponent_last3_ppr_allowed_per_game": 11.0,
-    "opponent_last3_matchup_rank": 13
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -7879,9 +8005,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 10.136363636363637,
-    "opponent_matchup_rank": 28,
+    "opponent_matchup_rank": 27,
     "opponent_last3_ppr_allowed_per_game": 6.8999999999999995,
-    "opponent_last3_matchup_rank": 26
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -7896,9 +8022,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 33.989999999999995,
-    "opponent_matchup_rank": 9,
-    "opponent_last3_ppr_allowed_per_game": 60.5,
+    "opponent_ppr_allowed_per_game": 34.59090909090909,
+    "opponent_matchup_rank": 5,
+    "opponent_last3_ppr_allowed_per_game": 53.86666666666667,
     "opponent_last3_matchup_rank": 2
   },
   {
@@ -7915,9 +8041,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 33.74363636363636,
-    "opponent_matchup_rank": 10,
+    "opponent_matchup_rank": 8,
     "opponent_last3_ppr_allowed_per_game": 29.833333333333332,
-    "opponent_last3_matchup_rank": 18
+    "opponent_last3_matchup_rank": 20
   },
   {
     "season": 2026,
@@ -7987,7 +8113,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 15.01,
-    "opponent_matchup_rank": 10,
+    "opponent_matchup_rank": 9,
     "opponent_last3_ppr_allowed_per_game": 18.2,
     "opponent_last3_matchup_rank": 3
   },
@@ -8005,9 +8131,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 9.899999999999999,
-    "opponent_matchup_rank": 31,
+    "opponent_matchup_rank": 30,
     "opponent_last3_ppr_allowed_per_game": 11.0,
-    "opponent_last3_matchup_rank": 13
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -8023,9 +8149,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 31.127272727272725,
-    "opponent_matchup_rank": 18,
+    "opponent_matchup_rank": 17,
     "opponent_last3_ppr_allowed_per_game": 35.7,
-    "opponent_last3_matchup_rank": 11
+    "opponent_last3_matchup_rank": 7
   },
   {
     "season": 2026,
@@ -8040,10 +8166,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 26.7,
+    "opponent_ppr_allowed_per_game": 26.827272727272728,
     "opponent_matchup_rank": 29,
-    "opponent_last3_ppr_allowed_per_game": 31.150000000000002,
-    "opponent_last3_matchup_rank": 17
+    "opponent_last3_ppr_allowed_per_game": 30.133333333333336,
+    "opponent_last3_matchup_rank": 19
   },
   {
     "season": 2026,
@@ -8058,10 +8184,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 9.98,
-    "opponent_matchup_rank": 29,
-    "opponent_last3_ppr_allowed_per_game": 9.65,
-    "opponent_last3_matchup_rank": 17
+    "opponent_ppr_allowed_per_game": 9.954545454545455,
+    "opponent_matchup_rank": 28,
+    "opponent_last3_ppr_allowed_per_game": 9.666666666666666,
+    "opponent_last3_matchup_rank": 19
   },
   {
     "season": 2026,
@@ -8077,7 +8203,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 15.01,
-    "opponent_matchup_rank": 10,
+    "opponent_matchup_rank": 9,
     "opponent_last3_ppr_allowed_per_game": 18.2,
     "opponent_last3_matchup_rank": 3
   },
@@ -8112,10 +8238,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 19.830000000000002,
-    "opponent_matchup_rank": 26,
-    "opponent_last3_ppr_allowed_per_game": 15.1,
-    "opponent_last3_matchup_rank": 27
+    "opponent_ppr_allowed_per_game": 19.336363636363636,
+    "opponent_matchup_rank": 27,
+    "opponent_last3_ppr_allowed_per_game": 14.866666666666667,
+    "opponent_last3_matchup_rank": 30
   },
   {
     "season": 2026,
@@ -8130,9 +8256,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 11.129999999999999,
-    "opponent_matchup_rank": 24,
-    "opponent_last3_ppr_allowed_per_game": 16.7,
+    "opponent_ppr_allowed_per_game": 11.818181818181818,
+    "opponent_matchup_rank": 21,
+    "opponent_last3_ppr_allowed_per_game": 17.366666666666667,
     "opponent_last3_matchup_rank": 4
   },
   {
@@ -8166,10 +8292,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 27.919999999999998,
-    "opponent_matchup_rank": 2,
-    "opponent_last3_ppr_allowed_per_game": 27.1,
-    "opponent_last3_matchup_rank": 12
+    "opponent_ppr_allowed_per_game": 26.327272727272728,
+    "opponent_matchup_rank": 3,
+    "opponent_last3_ppr_allowed_per_game": 21.533333333333335,
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -8205,7 +8331,7 @@
     "opponent_ppr_allowed_per_game": 30.82,
     "opponent_matchup_rank": 20,
     "opponent_last3_ppr_allowed_per_game": 34.0,
-    "opponent_last3_matchup_rank": 14
+    "opponent_last3_matchup_rank": 10
   },
   {
     "season": 2026,
@@ -8241,7 +8367,7 @@
     "opponent_ppr_allowed_per_game": 17.318181818181817,
     "opponent_matchup_rank": 13,
     "opponent_last3_ppr_allowed_per_game": 15.05,
-    "opponent_last3_matchup_rank": 21
+    "opponent_last3_matchup_rank": 19
   },
   {
     "season": 2026,
@@ -8256,10 +8382,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.759999999999998,
-    "opponent_matchup_rank": 22,
-    "opponent_last3_ppr_allowed_per_game": 21.05,
-    "opponent_last3_matchup_rank": 21
+    "opponent_ppr_allowed_per_game": 20.354545454545455,
+    "opponent_matchup_rank": 23,
+    "opponent_last3_ppr_allowed_per_game": 19.466666666666665,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -8275,9 +8401,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 11.30909090909091,
-    "opponent_matchup_rank": 23,
+    "opponent_matchup_rank": 24,
     "opponent_last3_ppr_allowed_per_game": 10.9,
-    "opponent_last3_matchup_rank": 14
+    "opponent_last3_matchup_rank": 15
   },
   {
     "season": 2026,
@@ -8292,10 +8418,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 25.009999999999998,
-    "opponent_matchup_rank": 7,
-    "opponent_last3_ppr_allowed_per_game": 28.9,
-    "opponent_last3_matchup_rank": 9
+    "opponent_ppr_allowed_per_game": 23.70909090909091,
+    "opponent_matchup_rank": 9,
+    "opponent_last3_ppr_allowed_per_game": 22.833333333333332,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -8310,10 +8436,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.25,
-    "opponent_matchup_rank": 15,
-    "opponent_last3_ppr_allowed_per_game": 24.8,
-    "opponent_last3_matchup_rank": 17
+    "opponent_ppr_allowed_per_game": 23.263636363636365,
+    "opponent_matchup_rank": 12,
+    "opponent_last3_ppr_allowed_per_game": 27.666666666666668,
+    "opponent_last3_matchup_rank": 10
   },
   {
     "season": 2026,
@@ -8328,10 +8454,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.759999999999998,
-    "opponent_matchup_rank": 22,
-    "opponent_last3_ppr_allowed_per_game": 21.05,
-    "opponent_last3_matchup_rank": 21
+    "opponent_ppr_allowed_per_game": 20.354545454545455,
+    "opponent_matchup_rank": 23,
+    "opponent_last3_ppr_allowed_per_game": 19.466666666666665,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -8385,7 +8511,7 @@
     "opponent_ppr_allowed_per_game": 39.96666666666666,
     "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 55.4,
-    "opponent_last3_matchup_rank": 3
+    "opponent_last3_matchup_rank": 1
   },
   {
     "season": 2026,
@@ -8418,9 +8544,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.080000000000002,
-    "opponent_matchup_rank": 16,
-    "opponent_last3_ppr_allowed_per_game": 50.6,
+    "opponent_ppr_allowed_per_game": 22.509090909090908,
+    "opponent_matchup_rank": 15,
+    "opponent_last3_ppr_allowed_per_game": 38.7,
     "opponent_last3_matchup_rank": 1
   },
   {
@@ -8437,9 +8563,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 22.5,
-    "opponent_matchup_rank": 14,
+    "opponent_matchup_rank": 16,
     "opponent_last3_ppr_allowed_per_game": 17.133333333333336,
-    "opponent_last3_matchup_rank": 26
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -8455,9 +8581,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 38.36363636363637,
-    "opponent_matchup_rank": 4,
+    "opponent_matchup_rank": 3,
     "opponent_last3_ppr_allowed_per_game": 41.35,
-    "opponent_last3_matchup_rank": 8
+    "opponent_last3_matchup_rank": 5
   },
   {
     "season": 2026,
@@ -8473,9 +8599,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 22.5,
-    "opponent_matchup_rank": 14,
+    "opponent_matchup_rank": 16,
     "opponent_last3_ppr_allowed_per_game": 17.133333333333336,
-    "opponent_last3_matchup_rank": 26
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -8490,10 +8616,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.03,
+    "opponent_ppr_allowed_per_game": 21.30909090909091,
     "opponent_matchup_rank": 19,
-    "opponent_last3_ppr_allowed_per_game": 17.45,
-    "opponent_last3_matchup_rank": 24
+    "opponent_last3_ppr_allowed_per_game": 19.666666666666668,
+    "opponent_last3_matchup_rank": 22
   },
   {
     "season": 2026,
@@ -8508,10 +8634,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.25,
-    "opponent_matchup_rank": 15,
-    "opponent_last3_ppr_allowed_per_game": 24.8,
-    "opponent_last3_matchup_rank": 17
+    "opponent_ppr_allowed_per_game": 23.263636363636365,
+    "opponent_matchup_rank": 12,
+    "opponent_last3_ppr_allowed_per_game": 27.666666666666668,
+    "opponent_last3_matchup_rank": 10
   },
   {
     "season": 2026,
@@ -8526,10 +8652,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 9.98,
-    "opponent_matchup_rank": 29,
-    "opponent_last3_ppr_allowed_per_game": 9.65,
-    "opponent_last3_matchup_rank": 17
+    "opponent_ppr_allowed_per_game": 9.954545454545455,
+    "opponent_matchup_rank": 28,
+    "opponent_last3_ppr_allowed_per_game": 9.666666666666666,
+    "opponent_last3_matchup_rank": 19
   },
   {
     "season": 2026,
@@ -8544,10 +8670,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 34.1,
-    "opponent_matchup_rank": 8,
-    "opponent_last3_ppr_allowed_per_game": 24.35,
-    "opponent_last3_matchup_rank": 25
+    "opponent_ppr_allowed_per_game": 33.60909090909091,
+    "opponent_matchup_rank": 10,
+    "opponent_last3_ppr_allowed_per_game": 25.8,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -8562,10 +8688,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.094,
-    "opponent_matchup_rank": 17,
-    "opponent_last3_ppr_allowed_per_game": 26.55,
-    "opponent_last3_matchup_rank": 23
+    "opponent_ppr_allowed_per_game": 33.303636363636365,
+    "opponent_matchup_rank": 12,
+    "opponent_last3_ppr_allowed_per_game": 32.833333333333336,
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -8599,9 +8725,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 18.78181818181818,
-    "opponent_matchup_rank": 27,
+    "opponent_matchup_rank": 29,
     "opponent_last3_ppr_allowed_per_game": 17.166666666666668,
-    "opponent_last3_matchup_rank": 25
+    "opponent_last3_matchup_rank": 26
   },
   {
     "season": 2026,
@@ -8616,10 +8742,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 17.688,
+    "opponent_ppr_allowed_per_game": 17.39818181818182,
     "opponent_matchup_rank": 30,
-    "opponent_last3_ppr_allowed_per_game": 17.75,
-    "opponent_last3_matchup_rank": 23
+    "opponent_last3_ppr_allowed_per_game": 16.666666666666668,
+    "opponent_last3_matchup_rank": 29
   },
   {
     "season": 2026,
@@ -8634,10 +8760,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.75,
+    "opponent_ppr_allowed_per_game": 22.145454545454545,
     "opponent_matchup_rank": 32,
-    "opponent_last3_ppr_allowed_per_game": 9.0,
-    "opponent_last3_matchup_rank": 32
+    "opponent_last3_ppr_allowed_per_game": 17.549999999999997,
+    "opponent_last3_matchup_rank": 31
   },
   {
     "season": 2026,
@@ -8653,9 +8779,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 27.854545454545452,
-    "opponent_matchup_rank": 27,
+    "opponent_matchup_rank": 25,
     "opponent_last3_ppr_allowed_per_game": 29.1,
-    "opponent_last3_matchup_rank": 19
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -8670,10 +8796,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 17.688,
+    "opponent_ppr_allowed_per_game": 17.39818181818182,
     "opponent_matchup_rank": 30,
-    "opponent_last3_ppr_allowed_per_game": 17.75,
-    "opponent_last3_matchup_rank": 23
+    "opponent_last3_ppr_allowed_per_game": 16.666666666666668,
+    "opponent_last3_matchup_rank": 29
   },
   {
     "season": 2026,
@@ -8691,7 +8817,7 @@
     "opponent_ppr_allowed_per_game": 21.345,
     "opponent_matchup_rank": 1,
     "opponent_last3_ppr_allowed_per_game": 28.206666666666667,
-    "opponent_last3_matchup_rank": 3
+    "opponent_last3_matchup_rank": 1
   },
   {
     "season": 2026,
@@ -8706,10 +8832,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 12.5,
-    "opponent_matchup_rank": 17,
-    "opponent_last3_ppr_allowed_per_game": 9.6,
-    "opponent_last3_matchup_rank": 18
+    "opponent_ppr_allowed_per_game": 13.227272727272727,
+    "opponent_matchup_rank": 14,
+    "opponent_last3_ppr_allowed_per_game": 15.05,
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -8724,10 +8850,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 10.64,
+    "opponent_ppr_allowed_per_game": 10.254545454545454,
     "opponent_matchup_rank": 26,
-    "opponent_last3_ppr_allowed_per_game": 12.149999999999999,
-    "opponent_last3_matchup_rank": 10
+    "opponent_last3_ppr_allowed_per_game": 10.233333333333333,
+    "opponent_last3_matchup_rank": 17
   },
   {
     "season": 2026,
@@ -8742,9 +8868,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.43,
+    "opponent_ppr_allowed_per_game": 20.0,
     "opponent_matchup_rank": 24,
-    "opponent_last3_ppr_allowed_per_game": 12.5,
+    "opponent_last3_ppr_allowed_per_game": 14.1,
     "opponent_last3_matchup_rank": 31
   },
   {
@@ -8760,10 +8886,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.536363636363635,
-    "opponent_matchup_rank": 13,
-    "opponent_last3_ppr_allowed_per_game": 30.0,
-    "opponent_last3_matchup_rank": 7
+    "opponent_ppr_allowed_per_game": 22.675,
+    "opponent_matchup_rank": 14,
+    "opponent_last3_ppr_allowed_per_game": 28.066666666666666,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -8778,10 +8904,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 28.43,
-    "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 16.5,
-    "opponent_last3_matchup_rank": 31
+    "opponent_ppr_allowed_per_game": 27.572727272727274,
+    "opponent_matchup_rank": 26,
+    "opponent_last3_ppr_allowed_per_game": 17.333333333333332,
+    "opponent_last3_matchup_rank": 32
   },
   {
     "season": 2026,
@@ -8814,10 +8940,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 23.64,
-    "opponent_matchup_rank": 10,
-    "opponent_last3_ppr_allowed_per_game": 28.1,
-    "opponent_last3_matchup_rank": 10
+    "opponent_ppr_allowed_per_game": 25.6,
+    "opponent_matchup_rank": 6,
+    "opponent_last3_ppr_allowed_per_game": 33.800000000000004,
+    "opponent_last3_matchup_rank": 3
   },
   {
     "season": 2026,
@@ -8851,7 +8977,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 16.754545454545454,
-    "opponent_matchup_rank": 4,
+    "opponent_matchup_rank": 3,
     "opponent_last3_ppr_allowed_per_game": 5.7,
     "opponent_last3_matchup_rank": 31
   },
@@ -8868,10 +8994,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 17.182,
-    "opponent_matchup_rank": 15,
-    "opponent_last3_ppr_allowed_per_game": 16.83,
-    "opponent_last3_matchup_rank": 14
+    "opponent_ppr_allowed_per_game": 16.82181818181818,
+    "opponent_matchup_rank": 14,
+    "opponent_last3_ppr_allowed_per_game": 15.626666666666665,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -8887,9 +9013,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 38.36363636363637,
-    "opponent_matchup_rank": 4,
+    "opponent_matchup_rank": 3,
     "opponent_last3_ppr_allowed_per_game": 41.35,
-    "opponent_last3_matchup_rank": 8
+    "opponent_last3_matchup_rank": 5
   },
   {
     "season": 2026,
@@ -8904,10 +9030,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 25.68,
-    "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 35.7,
-    "opponent_last3_matchup_rank": 2
+    "opponent_ppr_allowed_per_game": 25.845454545454547,
+    "opponent_matchup_rank": 5,
+    "opponent_last3_ppr_allowed_per_game": 31.6,
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -8922,10 +9048,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 39.06,
-    "opponent_matchup_rank": 3,
-    "opponent_last3_ppr_allowed_per_game": 44.7,
-    "opponent_last3_matchup_rank": 6
+    "opponent_ppr_allowed_per_game": 37.67272727272727,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 34.25,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -8940,10 +9066,28 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 28.43,
-    "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 16.5,
-    "opponent_last3_matchup_rank": 31
+    "opponent_ppr_allowed_per_game": 27.572727272727274,
+    "opponent_matchup_rank": 26,
+    "opponent_last3_ppr_allowed_per_game": 17.333333333333332,
+    "opponent_last3_matchup_rank": 32
+  },
+  {
+    "season": 2026,
+    "through_week": 12,
+    "upcoming_week": 13,
+    "player_id": "00-0039376",
+    "player_name": "S.Rattler",
+    "position": "QB",
+    "team": "NO",
+    "opponent": "GB",
+    "home_away": "HOME",
+    "game_date": "2026-12-06",
+    "bye": false,
+    "matchup_available": true,
+    "opponent_ppr_allowed_per_game": 12.659999999999998,
+    "opponent_matchup_rank": 27,
+    "opponent_last3_ppr_allowed_per_game": 9.49,
+    "opponent_last3_matchup_rank": 29
   },
   {
     "season": 2026,
@@ -8958,10 +9102,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 44.769999999999996,
+    "opponent_ppr_allowed_per_game": 43.11818181818182,
     "opponent_matchup_rank": 1,
-    "opponent_last3_ppr_allowed_per_game": 61.2,
-    "opponent_last3_matchup_rank": 1
+    "opponent_last3_ppr_allowed_per_game": 49.666666666666664,
+    "opponent_last3_matchup_rank": 3
   },
   {
     "season": 2026,
@@ -8976,10 +9120,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 10.64,
+    "opponent_ppr_allowed_per_game": 10.254545454545454,
     "opponent_matchup_rank": 26,
-    "opponent_last3_ppr_allowed_per_game": 12.149999999999999,
-    "opponent_last3_matchup_rank": 10
+    "opponent_last3_ppr_allowed_per_game": 10.233333333333333,
+    "opponent_last3_matchup_rank": 17
   },
   {
     "season": 2026,
@@ -9015,7 +9159,7 @@
     "opponent_ppr_allowed_per_game": 11.403636363636364,
     "opponent_matchup_rank": 30,
     "opponent_last3_ppr_allowed_per_game": 8.86,
-    "opponent_last3_matchup_rank": 29
+    "opponent_last3_matchup_rank": 30
   },
   {
     "season": 2026,
@@ -9033,7 +9177,7 @@
     "opponent_ppr_allowed_per_game": 12.11,
     "opponent_matchup_rank": 19,
     "opponent_last3_ppr_allowed_per_game": 6.6,
-    "opponent_last3_matchup_rank": 29
+    "opponent_last3_matchup_rank": 30
   },
   {
     "season": 2026,
@@ -9048,9 +9192,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.43,
+    "opponent_ppr_allowed_per_game": 20.0,
     "opponent_matchup_rank": 24,
-    "opponent_last3_ppr_allowed_per_game": 12.5,
+    "opponent_last3_ppr_allowed_per_game": 14.1,
     "opponent_last3_matchup_rank": 31
   },
   {
@@ -9069,7 +9213,7 @@
     "opponent_ppr_allowed_per_game": 32.31,
     "opponent_matchup_rank": 15,
     "opponent_last3_ppr_allowed_per_game": 34.949999999999996,
-    "opponent_last3_matchup_rank": 12
+    "opponent_last3_matchup_rank": 8
   },
   {
     "season": 2026,
@@ -9084,10 +9228,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.536363636363635,
-    "opponent_matchup_rank": 13,
-    "opponent_last3_ppr_allowed_per_game": 30.0,
-    "opponent_last3_matchup_rank": 7
+    "opponent_ppr_allowed_per_game": 22.675,
+    "opponent_matchup_rank": 14,
+    "opponent_last3_ppr_allowed_per_game": 28.066666666666666,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -9103,9 +9247,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 29.836363636363636,
-    "opponent_matchup_rank": 24,
+    "opponent_matchup_rank": 23,
     "opponent_last3_ppr_allowed_per_game": 32.266666666666666,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 13
   },
   {
     "season": 2026,
@@ -9138,10 +9282,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 14.12,
-    "opponent_matchup_rank": 11,
-    "opponent_last3_ppr_allowed_per_game": 8.1,
-    "opponent_last3_matchup_rank": 23
+    "opponent_ppr_allowed_per_game": 14.5,
+    "opponent_matchup_rank": 10,
+    "opponent_last3_ppr_allowed_per_game": 13.2,
+    "opponent_last3_matchup_rank": 8
   },
   {
     "season": 2026,
@@ -9157,9 +9301,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 11.30909090909091,
-    "opponent_matchup_rank": 23,
+    "opponent_matchup_rank": 24,
     "opponent_last3_ppr_allowed_per_game": 10.9,
-    "opponent_last3_matchup_rank": 14
+    "opponent_last3_matchup_rank": 15
   },
   {
     "season": 2026,
@@ -9174,10 +9318,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.16909090909091,
-    "opponent_matchup_rank": 2,
-    "opponent_last3_ppr_allowed_per_game": 22.26,
-    "opponent_last3_matchup_rank": 5
+    "opponent_ppr_allowed_per_game": 19.971666666666668,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 17.106666666666666,
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -9192,10 +9336,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 35.43,
-    "opponent_matchup_rank": 5,
-    "opponent_last3_ppr_allowed_per_game": 52.2,
-    "opponent_last3_matchup_rank": 4
+    "opponent_ppr_allowed_per_game": 34.43636363636364,
+    "opponent_matchup_rank": 6,
+    "opponent_last3_ppr_allowed_per_game": 38.35,
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -9211,7 +9355,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 9.945454545454545,
-    "opponent_matchup_rank": 30,
+    "opponent_matchup_rank": 29,
     "opponent_last3_ppr_allowed_per_game": 8.35,
     "opponent_last3_matchup_rank": 22
   },
@@ -9228,10 +9372,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 35.230000000000004,
-    "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 28.75,
-    "opponent_last3_matchup_rank": 20
+    "opponent_ppr_allowed_per_game": 33.5,
+    "opponent_matchup_rank": 11,
+    "opponent_last3_ppr_allowed_per_game": 24.566666666666666,
+    "opponent_last3_matchup_rank": 26
   },
   {
     "season": 2026,
@@ -9246,10 +9390,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 31.1,
-    "opponent_matchup_rank": 19,
-    "opponent_last3_ppr_allowed_per_game": 45.3,
-    "opponent_last3_matchup_rank": 5
+    "opponent_ppr_allowed_per_game": 28.7,
+    "opponent_matchup_rank": 24,
+    "opponent_last3_ppr_allowed_per_game": 25.0,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -9265,9 +9409,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 15.090909090909092,
-    "opponent_matchup_rank": 9,
+    "opponent_matchup_rank": 7,
     "opponent_last3_ppr_allowed_per_game": 10.133333333333335,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 18
   },
   {
     "season": 2026,
@@ -9282,10 +9426,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 44.769999999999996,
+    "opponent_ppr_allowed_per_game": 43.11818181818182,
     "opponent_matchup_rank": 1,
-    "opponent_last3_ppr_allowed_per_game": 61.2,
-    "opponent_last3_matchup_rank": 1
+    "opponent_last3_ppr_allowed_per_game": 49.666666666666664,
+    "opponent_last3_matchup_rank": 3
   },
   {
     "season": 2026,
@@ -9300,10 +9444,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 27.77,
+    "opponent_ppr_allowed_per_game": 26.91818181818182,
     "opponent_matchup_rank": 28,
-    "opponent_last3_ppr_allowed_per_game": 37.699999999999996,
-    "opponent_last3_matchup_rank": 9
+    "opponent_last3_ppr_allowed_per_game": 31.266666666666666,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -9318,10 +9462,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 35.230000000000004,
-    "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 28.75,
-    "opponent_last3_matchup_rank": 20
+    "opponent_ppr_allowed_per_game": 33.5,
+    "opponent_matchup_rank": 11,
+    "opponent_last3_ppr_allowed_per_game": 24.566666666666666,
+    "opponent_last3_matchup_rank": 26
   },
   {
     "season": 2026,
@@ -9336,10 +9480,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 12.86,
-    "opponent_matchup_rank": 16,
-    "opponent_last3_ppr_allowed_per_game": 9.4,
-    "opponent_last3_matchup_rank": 19
+    "opponent_ppr_allowed_per_game": 12.2,
+    "opponent_matchup_rank": 17,
+    "opponent_last3_ppr_allowed_per_game": 8.133333333333333,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -9357,7 +9501,7 @@
     "opponent_ppr_allowed_per_game": 30.82,
     "opponent_matchup_rank": 20,
     "opponent_last3_ppr_allowed_per_game": 34.0,
-    "opponent_last3_matchup_rank": 14
+    "opponent_last3_matchup_rank": 10
   },
   {
     "season": 2026,
@@ -9372,10 +9516,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 12.86,
-    "opponent_matchup_rank": 16,
-    "opponent_last3_ppr_allowed_per_game": 9.4,
-    "opponent_last3_matchup_rank": 19
+    "opponent_ppr_allowed_per_game": 12.2,
+    "opponent_matchup_rank": 17,
+    "opponent_last3_ppr_allowed_per_game": 8.133333333333333,
+    "opponent_last3_matchup_rank": 23
   },
   {
     "season": 2026,
@@ -9408,10 +9552,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 35.43,
-    "opponent_matchup_rank": 5,
-    "opponent_last3_ppr_allowed_per_game": 52.2,
-    "opponent_last3_matchup_rank": 4
+    "opponent_ppr_allowed_per_game": 34.43636363636364,
+    "opponent_matchup_rank": 6,
+    "opponent_last3_ppr_allowed_per_game": 38.35,
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -9444,10 +9588,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 9.68,
-    "opponent_matchup_rank": 32,
-    "opponent_last3_ppr_allowed_per_game": 11.249999999999998,
-    "opponent_last3_matchup_rank": 12
+    "opponent_ppr_allowed_per_game": 9.618181818181817,
+    "opponent_matchup_rank": 31,
+    "opponent_last3_ppr_allowed_per_game": 10.499999999999998,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -9462,10 +9606,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.7,
-    "opponent_matchup_rank": 23,
-    "opponent_last3_ppr_allowed_per_game": 24.9,
-    "opponent_last3_matchup_rank": 16
+    "opponent_ppr_allowed_per_game": 20.845454545454547,
+    "opponent_matchup_rank": 20,
+    "opponent_last3_ppr_allowed_per_game": 24.03333333333333,
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -9483,7 +9627,7 @@
     "opponent_ppr_allowed_per_game": 39.96666666666666,
     "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 55.4,
-    "opponent_last3_matchup_rank": 3
+    "opponent_last3_matchup_rank": 1
   },
   {
     "season": 2026,
@@ -9499,7 +9643,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 26.70909090909091,
-    "opponent_matchup_rank": 3,
+    "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 31.7,
     "opponent_last3_matchup_rank": 5
   },
@@ -9516,10 +9660,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 21.03,
+    "opponent_ppr_allowed_per_game": 21.30909090909091,
     "opponent_matchup_rank": 19,
-    "opponent_last3_ppr_allowed_per_game": 17.45,
-    "opponent_last3_matchup_rank": 24
+    "opponent_last3_ppr_allowed_per_game": 19.666666666666668,
+    "opponent_last3_matchup_rank": 22
   },
   {
     "season": 2026,
@@ -9535,9 +9679,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 10.136363636363637,
-    "opponent_matchup_rank": 28,
+    "opponent_matchup_rank": 27,
     "opponent_last3_ppr_allowed_per_game": 6.8999999999999995,
-    "opponent_last3_matchup_rank": 26
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -9555,7 +9699,7 @@
     "opponent_ppr_allowed_per_game": 30.82,
     "opponent_matchup_rank": 20,
     "opponent_last3_ppr_allowed_per_game": 34.0,
-    "opponent_last3_matchup_rank": 14
+    "opponent_last3_matchup_rank": 10
   },
   {
     "season": 2026,
@@ -9589,9 +9733,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 22.5,
-    "opponent_matchup_rank": 14,
+    "opponent_matchup_rank": 16,
     "opponent_last3_ppr_allowed_per_game": 17.133333333333336,
-    "opponent_last3_matchup_rank": 26
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -9606,10 +9750,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 39.06,
-    "opponent_matchup_rank": 3,
-    "opponent_last3_ppr_allowed_per_game": 44.7,
-    "opponent_last3_matchup_rank": 6
+    "opponent_ppr_allowed_per_game": 37.67272727272727,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 34.25,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -9624,10 +9768,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 18.14,
-    "opponent_matchup_rank": 29,
-    "opponent_last3_ppr_allowed_per_game": 14.9,
-    "opponent_last3_matchup_rank": 29
+    "opponent_ppr_allowed_per_game": 19.045454545454547,
+    "opponent_matchup_rank": 28,
+    "opponent_last3_ppr_allowed_per_game": 19.3,
+    "opponent_last3_matchup_rank": 24
   },
   {
     "season": 2026,
@@ -9645,7 +9789,7 @@
     "opponent_ppr_allowed_per_game": 17.318181818181817,
     "opponent_matchup_rank": 13,
     "opponent_last3_ppr_allowed_per_game": 15.05,
-    "opponent_last3_matchup_rank": 21
+    "opponent_last3_matchup_rank": 19
   },
   {
     "season": 2026,
@@ -9661,7 +9805,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 9.945454545454545,
-    "opponent_matchup_rank": 30,
+    "opponent_matchup_rank": 29,
     "opponent_last3_ppr_allowed_per_game": 8.35,
     "opponent_last3_matchup_rank": 22
   },
@@ -9678,10 +9822,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 44.769999999999996,
+    "opponent_ppr_allowed_per_game": 43.11818181818182,
     "opponent_matchup_rank": 1,
-    "opponent_last3_ppr_allowed_per_game": 61.2,
-    "opponent_last3_matchup_rank": 1
+    "opponent_last3_ppr_allowed_per_game": 49.666666666666664,
+    "opponent_last3_matchup_rank": 3
   },
   {
     "season": 2026,
@@ -9697,9 +9841,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 9.899999999999999,
-    "opponent_matchup_rank": 31,
+    "opponent_matchup_rank": 30,
     "opponent_last3_ppr_allowed_per_game": 11.0,
-    "opponent_last3_matchup_rank": 13
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -9714,10 +9858,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 26.7,
+    "opponent_ppr_allowed_per_game": 26.827272727272728,
     "opponent_matchup_rank": 29,
-    "opponent_last3_ppr_allowed_per_game": 31.150000000000002,
-    "opponent_last3_matchup_rank": 17
+    "opponent_last3_ppr_allowed_per_game": 30.133333333333336,
+    "opponent_last3_matchup_rank": 19
   },
   {
     "season": 2026,
@@ -9733,9 +9877,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 21.092727272727274,
-    "opponent_matchup_rank": 3,
+    "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 18.18,
-    "opponent_last3_matchup_rank": 13
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -9750,10 +9894,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 15.91,
+    "opponent_ppr_allowed_per_game": 15.445454545454545,
     "opponent_matchup_rank": 6,
-    "opponent_last3_ppr_allowed_per_game": 14.0,
-    "opponent_last3_matchup_rank": 7
+    "opponent_last3_ppr_allowed_per_game": 12.933333333333335,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -9786,9 +9930,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.080000000000002,
-    "opponent_matchup_rank": 16,
-    "opponent_last3_ppr_allowed_per_game": 50.6,
+    "opponent_ppr_allowed_per_game": 22.509090909090908,
+    "opponent_matchup_rank": 15,
+    "opponent_last3_ppr_allowed_per_game": 38.7,
     "opponent_last3_matchup_rank": 1
   },
   {
@@ -9804,10 +9948,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 20.7,
-    "opponent_matchup_rank": 23,
-    "opponent_last3_ppr_allowed_per_game": 24.9,
-    "opponent_last3_matchup_rank": 16
+    "opponent_ppr_allowed_per_game": 20.845454545454547,
+    "opponent_matchup_rank": 20,
+    "opponent_last3_ppr_allowed_per_game": 24.03333333333333,
+    "opponent_last3_matchup_rank": 14
   },
   {
     "season": 2026,
@@ -9822,10 +9966,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 30.21,
-    "opponent_matchup_rank": 23,
-    "opponent_last3_ppr_allowed_per_game": 27.8,
-    "opponent_last3_matchup_rank": 22
+    "opponent_ppr_allowed_per_game": 30.972727272727273,
+    "opponent_matchup_rank": 19,
+    "opponent_last3_ppr_allowed_per_game": 31.400000000000002,
+    "opponent_last3_matchup_rank": 15
   },
   {
     "season": 2026,
@@ -9843,7 +9987,7 @@
     "opponent_ppr_allowed_per_game": 20.79090909090909,
     "opponent_matchup_rank": 21,
     "opponent_last3_ppr_allowed_per_game": 24.499999999999996,
-    "opponent_last3_matchup_rank": 18
+    "opponent_last3_matchup_rank": 13
   },
   {
     "season": 2026,
@@ -9858,10 +10002,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 25.009999999999998,
-    "opponent_matchup_rank": 7,
-    "opponent_last3_ppr_allowed_per_game": 28.9,
-    "opponent_last3_matchup_rank": 9
+    "opponent_ppr_allowed_per_game": 23.70909090909091,
+    "opponent_matchup_rank": 9,
+    "opponent_last3_ppr_allowed_per_game": 22.833333333333332,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -9876,10 +10020,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 12.5,
-    "opponent_matchup_rank": 17,
-    "opponent_last3_ppr_allowed_per_game": 9.6,
-    "opponent_last3_matchup_rank": 18
+    "opponent_ppr_allowed_per_game": 13.227272727272727,
+    "opponent_matchup_rank": 14,
+    "opponent_last3_ppr_allowed_per_game": 15.05,
+    "opponent_last3_matchup_rank": 6
   },
   {
     "season": 2026,
@@ -9894,10 +10038,10 @@
     "game_date": "2026-12-07",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 19.84,
-    "opponent_matchup_rank": 25,
-    "opponent_last3_ppr_allowed_per_game": 14.100000000000001,
-    "opponent_last3_matchup_rank": 30
+    "opponent_ppr_allowed_per_game": 19.827272727272728,
+    "opponent_matchup_rank": 26,
+    "opponent_last3_ppr_allowed_per_game": 16.900000000000002,
+    "opponent_last3_matchup_rank": 28
   },
   {
     "season": 2026,
@@ -9913,9 +10057,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 15.090909090909092,
-    "opponent_matchup_rank": 9,
+    "opponent_matchup_rank": 7,
     "opponent_last3_ppr_allowed_per_game": 10.133333333333335,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 18
   },
   {
     "season": 2026,
@@ -9951,7 +10095,7 @@
     "opponent_ppr_allowed_per_game": 12.659999999999998,
     "opponent_matchup_rank": 27,
     "opponent_last3_ppr_allowed_per_game": 9.49,
-    "opponent_last3_matchup_rank": 28
+    "opponent_last3_matchup_rank": 29
   },
   {
     "season": 2026,
@@ -10002,10 +10146,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 39.06,
-    "opponent_matchup_rank": 3,
-    "opponent_last3_ppr_allowed_per_game": 44.7,
-    "opponent_last3_matchup_rank": 6
+    "opponent_ppr_allowed_per_game": 37.67272727272727,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 34.25,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -10020,10 +10164,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 16.544,
-    "opponent_matchup_rank": 18,
-    "opponent_last3_ppr_allowed_per_game": 11.219999999999999,
-    "opponent_last3_matchup_rank": 27
+    "opponent_ppr_allowed_per_game": 16.78,
+    "opponent_matchup_rank": 15,
+    "opponent_last3_ppr_allowed_per_game": 13.86,
+    "opponent_last3_matchup_rank": 22
   },
   {
     "season": 2026,
@@ -10038,10 +10182,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 19.830000000000002,
-    "opponent_matchup_rank": 26,
-    "opponent_last3_ppr_allowed_per_game": 15.1,
-    "opponent_last3_matchup_rank": 27
+    "opponent_ppr_allowed_per_game": 19.336363636363636,
+    "opponent_matchup_rank": 27,
+    "opponent_last3_ppr_allowed_per_game": 14.866666666666667,
+    "opponent_last3_matchup_rank": 30
   },
   {
     "season": 2026,
@@ -10056,10 +10200,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 13.972,
-    "opponent_matchup_rank": 24,
-    "opponent_last3_ppr_allowed_per_game": 19.93,
-    "opponent_last3_matchup_rank": 11
+    "opponent_ppr_allowed_per_game": 14.92181818181818,
+    "opponent_matchup_rank": 23,
+    "opponent_last3_ppr_allowed_per_game": 21.426666666666666,
+    "opponent_last3_matchup_rank": 4
   },
   {
     "season": 2026,
@@ -10074,10 +10218,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 44.769999999999996,
+    "opponent_ppr_allowed_per_game": 43.11818181818182,
     "opponent_matchup_rank": 1,
-    "opponent_last3_ppr_allowed_per_game": 61.2,
-    "opponent_last3_matchup_rank": 1
+    "opponent_last3_ppr_allowed_per_game": 49.666666666666664,
+    "opponent_last3_matchup_rank": 3
   },
   {
     "season": 2026,
@@ -10093,9 +10237,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 25.958333333333332,
-    "opponent_matchup_rank": 5,
+    "opponent_matchup_rank": 4,
     "opponent_last3_ppr_allowed_per_game": 26.433333333333334,
-    "opponent_last3_matchup_rank": 13
+    "opponent_last3_matchup_rank": 11
   },
   {
     "season": 2026,
@@ -10110,10 +10254,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.596,
-    "opponent_matchup_rank": 13,
-    "opponent_last3_ppr_allowed_per_game": 24.2,
-    "opponent_last3_matchup_rank": 26
+    "opponent_ppr_allowed_per_game": 31.123636363636365,
+    "opponent_matchup_rank": 18,
+    "opponent_last3_ppr_allowed_per_game": 21.599999999999998,
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -10129,7 +10273,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 16.754545454545454,
-    "opponent_matchup_rank": 4,
+    "opponent_matchup_rank": 3,
     "opponent_last3_ppr_allowed_per_game": 5.7,
     "opponent_last3_matchup_rank": 31
   },
@@ -10164,10 +10308,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 22.536363636363635,
-    "opponent_matchup_rank": 13,
-    "opponent_last3_ppr_allowed_per_game": 30.0,
-    "opponent_last3_matchup_rank": 7
+    "opponent_ppr_allowed_per_game": 22.675,
+    "opponent_matchup_rank": 14,
+    "opponent_last3_ppr_allowed_per_game": 28.066666666666666,
+    "opponent_last3_matchup_rank": 9
   },
   {
     "season": 2026,
@@ -10185,7 +10329,7 @@
     "opponent_ppr_allowed_per_game": 21.663636363636364,
     "opponent_matchup_rank": 18,
     "opponent_last3_ppr_allowed_per_game": 25.599999999999998,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -10200,9 +10344,9 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 33.989999999999995,
-    "opponent_matchup_rank": 9,
-    "opponent_last3_ppr_allowed_per_game": 60.5,
+    "opponent_ppr_allowed_per_game": 34.59090909090909,
+    "opponent_matchup_rank": 5,
+    "opponent_last3_ppr_allowed_per_game": 53.86666666666667,
     "opponent_last3_matchup_rank": 2
   },
   {
@@ -10219,9 +10363,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 29.836363636363636,
-    "opponent_matchup_rank": 24,
+    "opponent_matchup_rank": 23,
     "opponent_last3_ppr_allowed_per_game": 32.266666666666666,
-    "opponent_last3_matchup_rank": 15
+    "opponent_last3_matchup_rank": 13
   },
   {
     "season": 2026,
@@ -10236,10 +10380,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 27.77,
+    "opponent_ppr_allowed_per_game": 26.91818181818182,
     "opponent_matchup_rank": 28,
-    "opponent_last3_ppr_allowed_per_game": 37.699999999999996,
-    "opponent_last3_matchup_rank": 9
+    "opponent_last3_ppr_allowed_per_game": 31.266666666666666,
+    "opponent_last3_matchup_rank": 16
   },
   {
     "season": 2026,
@@ -10254,10 +10398,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.596,
-    "opponent_matchup_rank": 13,
-    "opponent_last3_ppr_allowed_per_game": 24.2,
-    "opponent_last3_matchup_rank": 26
+    "opponent_ppr_allowed_per_game": 31.123636363636365,
+    "opponent_matchup_rank": 18,
+    "opponent_last3_ppr_allowed_per_game": 21.599999999999998,
+    "opponent_last3_matchup_rank": 27
   },
   {
     "season": 2026,
@@ -10309,9 +10453,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 25.958333333333332,
-    "opponent_matchup_rank": 5,
+    "opponent_matchup_rank": 4,
     "opponent_last3_ppr_allowed_per_game": 26.433333333333334,
-    "opponent_last3_matchup_rank": 13
+    "opponent_last3_matchup_rank": 11
   },
   {
     "season": 2026,
@@ -10326,10 +10470,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 17.38181818181818,
-    "opponent_matchup_rank": 3,
-    "opponent_last3_ppr_allowed_per_game": 26.599999999999998,
-    "opponent_last3_matchup_rank": 1
+    "opponent_ppr_allowed_per_game": 16.5,
+    "opponent_matchup_rank": 4,
+    "opponent_last3_ppr_allowed_per_game": 20.0,
+    "opponent_last3_matchup_rank": 2
   },
   {
     "season": 2026,
@@ -10345,9 +10489,9 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 33.74363636363636,
-    "opponent_matchup_rank": 10,
+    "opponent_matchup_rank": 8,
     "opponent_last3_ppr_allowed_per_game": 29.833333333333332,
-    "opponent_last3_matchup_rank": 18
+    "opponent_last3_matchup_rank": 20
   },
   {
     "season": 2026,
@@ -10362,10 +10506,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 15.12,
-    "opponent_matchup_rank": 8,
-    "opponent_last3_ppr_allowed_per_game": 11.8,
-    "opponent_last3_matchup_rank": 11
+    "opponent_ppr_allowed_per_game": 13.918181818181818,
+    "opponent_matchup_rank": 13,
+    "opponent_last3_ppr_allowed_per_game": 8.5,
+    "opponent_last3_matchup_rank": 21
   },
   {
     "season": 2026,
@@ -10381,7 +10525,7 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 26.70909090909091,
-    "opponent_matchup_rank": 3,
+    "opponent_matchup_rank": 2,
     "opponent_last3_ppr_allowed_per_game": 31.7,
     "opponent_last3_matchup_rank": 5
   },
@@ -10398,10 +10542,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 17.688,
+    "opponent_ppr_allowed_per_game": 17.39818181818182,
     "opponent_matchup_rank": 30,
-    "opponent_last3_ppr_allowed_per_game": 17.75,
-    "opponent_last3_matchup_rank": 23
+    "opponent_last3_ppr_allowed_per_game": 16.666666666666668,
+    "opponent_last3_matchup_rank": 29
   },
   {
     "season": 2026,
@@ -10416,10 +10560,10 @@
     "game_date": "2026-12-06",
     "bye": false,
     "matchup_available": true,
-    "opponent_ppr_allowed_per_game": 32.094,
-    "opponent_matchup_rank": 17,
-    "opponent_last3_ppr_allowed_per_game": 26.55,
-    "opponent_last3_matchup_rank": 23
+    "opponent_ppr_allowed_per_game": 33.303636363636365,
+    "opponent_matchup_rank": 12,
+    "opponent_last3_ppr_allowed_per_game": 32.833333333333336,
+    "opponent_last3_matchup_rank": 12
   },
   {
     "season": 2026,
@@ -10453,8 +10597,8 @@
     "bye": false,
     "matchup_available": true,
     "opponent_ppr_allowed_per_game": 38.36363636363637,
-    "opponent_matchup_rank": 4,
+    "opponent_matchup_rank": 3,
     "opponent_last3_ppr_allowed_per_game": 41.35,
-    "opponent_last3_matchup_rank": 8
+    "opponent_last3_matchup_rank": 5
   }
 ]
