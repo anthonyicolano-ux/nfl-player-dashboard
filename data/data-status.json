@@ -1,10 +1,10 @@
 {
   "status": "validated",
   "season": 2026,
-  "latest_week": 12,
-  "generated_at_utc": "2026-12-03T13:40:59.755613+00:00",
-  "player_week_records": 4005,
-  "unique_players": 589,
+  "latest_week": 13,
+  "generated_at_utc": "2026-12-04T19:50:16.720784+00:00",
+  "player_week_records": 4027,
+  "unique_players": 590,
   "teams_found": 32,
   "teams": [
     "ARI",
@@ -43,7 +43,7 @@
   "position_counts": {
     "WR": 236,
     "RB": 151,
-    "TE": 128,
+    "TE": 129,
     "QB": 74
   },
   "sources": {
@@ -53,28 +53,28 @@
     },
     "snap_counts": {
       "status": "loaded",
-      "matched_records": 3982,
+      "matched_records": 4004,
       "coverage": 0.9943
     },
     "advanced_passing": {
       "status": "loaded",
-      "eligible_records": 412,
+      "eligible_records": 414,
       "matched_records": 412,
-      "coverage": 1.0,
+      "coverage": 0.9951690821256038,
       "total_matches": 412
     },
     "advanced_rushing": {
       "status": "loaded",
-      "eligible_records": 1415,
+      "eligible_records": 1422,
       "matched_records": 1395,
-      "coverage": 0.9858657243816255,
+      "coverage": 0.9810126582278481,
       "total_matches": 1395
     },
     "advanced_receiving": {
       "status": "loaded",
-      "eligible_records": 2831,
+      "eligible_records": 2848,
       "matched_records": 2816,
-      "coverage": 0.9947015188979159,
+      "coverage": 0.9887640449438202,
       "total_matches": 2816
     }
   },
