@@ -2,7 +2,7 @@
   "status": "validated",
   "season": 2026,
   "latest_week": 14,
-  "generated_at_utc": "2026-12-15T08:50:38.327329+00:00",
+  "generated_at_utc": "2026-12-16T05:08:15.562902+00:00",
   "player_week_records": 4671,
   "unique_players": 607,
   "teams_found": 32,
@@ -53,8 +53,8 @@
     },
     "snap_counts": {
       "status": "loaded",
-      "matched_records": 4625,
-      "coverage": 0.9902
+      "matched_records": 4647,
+      "coverage": 0.9949
     },
     "advanced_passing": {
       "status": "loaded",
