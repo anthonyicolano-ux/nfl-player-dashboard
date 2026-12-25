@@ -4451,7 +4451,7 @@
     "team": "JAC",
     "opponent": "WAS",
     "home_away": "HOME",
-    "game_date": "2027-01-03",
+    "game_date": "2027-01-02",
     "game_type": "REG"
   },
   {
@@ -4460,7 +4460,7 @@
     "team": "KC",
     "opponent": "LAC",
     "home_away": "AWAY",
-    "game_date": "2027-01-03",
+    "game_date": "2027-01-02",
     "game_type": "REG"
   },
   {
@@ -4478,7 +4478,7 @@
     "team": "LAC",
     "opponent": "KC",
     "home_away": "HOME",
-    "game_date": "2027-01-03",
+    "game_date": "2027-01-02",
     "game_type": "REG"
   },
   {
@@ -4604,7 +4604,7 @@
     "team": "WAS",
     "opponent": "JAC",
     "home_away": "AWAY",
-    "game_date": "2027-01-03",
+    "game_date": "2027-01-02",
     "game_type": "REG"
   },
   {
