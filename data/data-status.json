@@ -2,8 +2,8 @@
   "status": "validated",
   "season": 2026,
   "latest_week": 16,
-  "generated_at_utc": "2026-12-28T21:38:35.354875+00:00",
-  "player_week_records": 5360,
+  "generated_at_utc": "2026-12-29T18:59:09.575110+00:00",
+  "player_week_records": 5379,
   "unique_players": 623,
   "teams_found": 32,
   "teams": [
@@ -53,29 +53,29 @@
     },
     "snap_counts": {
       "status": "loaded",
-      "matched_records": 5332,
+      "matched_records": 5351,
       "coverage": 0.9948
     },
     "advanced_passing": {
       "status": "loaded",
-      "eligible_records": 558,
-      "matched_records": 531,
-      "coverage": 0.9516129032258065,
-      "total_matches": 531
+      "eligible_records": 561,
+      "matched_records": 537,
+      "coverage": 0.9572192513368984,
+      "total_matches": 537
     },
     "advanced_rushing": {
       "status": "loaded",
-      "eligible_records": 1884,
-      "matched_records": 1774,
-      "coverage": 0.9416135881104034,
-      "total_matches": 1774
+      "eligible_records": 1893,
+      "matched_records": 1793,
+      "coverage": 0.9471737982039091,
+      "total_matches": 1793
     },
     "advanced_receiving": {
       "status": "loaded",
-      "eligible_records": 3777,
-      "matched_records": 3589,
-      "coverage": 0.9502250463330686,
-      "total_matches": 3589
+      "eligible_records": 3791,
+      "matched_records": 3624,
+      "coverage": 0.955948298601952,
+      "total_matches": 3624
     }
   },
   "license": "CC BY 4.0",
