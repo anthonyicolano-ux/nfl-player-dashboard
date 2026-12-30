@@ -2,7 +2,7 @@
   "status": "validated",
   "season": 2026,
   "latest_week": 16,
-  "generated_at_utc": "2026-12-29T18:59:09.575110+00:00",
+  "generated_at_utc": "2026-12-30T23:07:45.752692+00:00",
   "player_week_records": 5379,
   "unique_players": 623,
   "teams_found": 32,
@@ -59,23 +59,23 @@
     "advanced_passing": {
       "status": "loaded",
       "eligible_records": 561,
-      "matched_records": 537,
-      "coverage": 0.9572192513368984,
-      "total_matches": 537
+      "matched_records": 558,
+      "coverage": 0.9946524064171123,
+      "total_matches": 558
     },
     "advanced_rushing": {
       "status": "loaded",
       "eligible_records": 1893,
-      "matched_records": 1793,
-      "coverage": 0.9471737982039091,
-      "total_matches": 1793
+      "matched_records": 1863,
+      "coverage": 0.9841521394611727,
+      "total_matches": 1863
     },
     "advanced_receiving": {
       "status": "loaded",
       "eligible_records": 3791,
-      "matched_records": 3624,
-      "coverage": 0.955948298601952,
-      "total_matches": 3624
+      "matched_records": 3761,
+      "coverage": 0.9920865207069375,
+      "total_matches": 3761
     }
   },
   "license": "CC BY 4.0",
